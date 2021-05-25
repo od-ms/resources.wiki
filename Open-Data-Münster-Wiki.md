@@ -3,3 +3,6 @@
 ## Daten
 
 * 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
+
+* 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
+
