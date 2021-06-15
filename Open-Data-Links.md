@@ -6,3 +6,6 @@
 
 * 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
 
+## Datenschutz
+
+* 03/2017 **Leitfaden für Datenschutz bei Open Data** - Ansätze und Instrumente für die verantwortungsvolle Öffnung von Verwaltungsdaten (Julia Manske und Dr. Tobias Knobloch / Stiftung NV) - https://www.stiftung-nv.de/sites/default/files/policy_brief_leitfaden_open_data_datenschutz.pdf
