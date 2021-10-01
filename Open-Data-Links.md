@@ -14,3 +14,7 @@
 ## Datenschutz
 
 * 03/2017 **Leitfaden für Datenschutz bei Open Data** - Ansätze und Instrumente für die verantwortungsvolle Öffnung von Verwaltungsdaten (Julia Manske und Dr. Tobias Knobloch / Stiftung NV) - https://www.stiftung-nv.de/sites/default/files/policy_brief_leitfaden_open_data_datenschutz.pdf
+
+## Lizenzen
+
+* 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
