@@ -1,7 +1,9 @@
 # Links zu interessanten Studien
 
 * Kompetenzzentrum Öffentliche IT - https://www.oeffentliche-it.de/publikationen
-* eGov-Campus Ringvorlesung (Vorträge) - https://egov-campus.org/ringvorlesung
+* Videos / Vortrags-Aufzeichnungen
+  * EGov-Campus Ringvorlesung - https://egov-campus.org/ringvorlesung
+  * Creative Bureaucracy Festival Videothek - https://creativebureaucracy.org/discover/
 
 ## Daten
 
