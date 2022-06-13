@@ -17,6 +17,9 @@
 
 * 02/2021 - **Hochwertige Datensätze in Deutschland** (Studie im Auftrag des Bundesministeriums für Wirtschaft und Energie BMWi) - https://www.bmwi.de/Redaktion/DE/Publikationen/Studien/studie-hochwertige-datensaetze-in-deutschland.html
 
+## Metadaten
+* 06/2022 - **DCAT-AP.de Metadaten - Inkl. Tipps zum korrekten Ausfüllen** (Vortragsfolien Mila Frerichs) - https://offenedatenberatung.de/presentationen/open-data-vernetzungstreffen/metadaten/
+
 ## Datenschutz
 
 * 03/2017 **Leitfaden für Datenschutz bei Open Data** - Ansätze und Instrumente für die verantwortungsvolle Öffnung von Verwaltungsdaten (Julia Manske und Dr. Tobias Knobloch / Stiftung NV) - https://www.stiftung-nv.de/sites/default/files/policy_brief_leitfaden_open_data_datenschutz.pdf
