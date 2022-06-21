@@ -18,7 +18,17 @@
 * 02/2021 - **Hochwertige Datensätze in Deutschland** (Studie im Auftrag des Bundesministeriums für Wirtschaft und Energie BMWi) - https://www.bmwi.de/Redaktion/DE/Publikationen/Studien/studie-hochwertige-datensaetze-in-deutschland.html
 
 ## Metadaten
+
 * 06/2022 - **DCAT-AP.de Metadaten - Inkl. Tipps zum korrekten Ausfüllen** (Vortragsfolien Mila Frerichs) - https://offenedatenberatung.de/presentationen/open-data-vernetzungstreffen/metadaten/
+
+## Standards
+
+* Frictionless Data - https://frictionlessdata.io
+  * Der Ansatz erscheint sinnvoll: Die Originaldaten können im CSV-Format bleiben und müssen nicht angepasst werden. Statt dessen werden JSON-Dateien dazugelegt. Durch deren standardisiertes Metadatenformat werden die Inhalte der CSV-Dateien näher beschrieben.
+  * Es gibt bereits Tools, die beim Erzeugen und beim Anwenden dieses Formats unterstützen, sowie Programmierbibliotheken für gängige Priogrammiersprachen. Beispiele: 
+  * Durch den Data Package Creator können die benötigten JSON-Dateien interaktiv erstellt werden: https://create.frictionlessdata.io
+  * Auf Dathub.io können bestehende Frictionless Datapackages interaktiv erkundet werden: https://datahub.io/
+
 
 ## Datenschutz
 
@@ -29,5 +39,6 @@
 * 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
 
 ## Muster-Dienstanweisung
+
 
 * 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertgal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
