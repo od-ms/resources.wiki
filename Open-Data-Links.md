@@ -5,7 +5,7 @@
   * EGov-Campus Ringvorlesung - https://egov-campus.org/ringvorlesung
   * Creative Bureaucracy Festival Videothek - https://creativebureaucracy.org/discover/
 * Linksammlung Digitale Souveränität / Datensouveränität
-  * Selbst zusammengetragene Links im Musterklauseln-Repository: https://www.smart-city-dialog.de/nationale-dialogplattform
+  * Selbst zusammengetragene Links im Musterklauseln-Repository - https://github.com/od-ms/datennutzungsklauseln-muster/issues/18
 
 ## Daten
 
