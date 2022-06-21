@@ -20,6 +20,9 @@
 ## Metadaten
 
 * 06/2022 - **DCAT-AP.de Metadaten - Inkl. Tipps zum korrekten Ausfüllen** (Vortragsfolien Mila Frerichs) - https://offenedatenberatung.de/presentationen/open-data-vernetzungstreffen/metadaten/
+* 06/2021 - **Open Data and the Status Quo** - A Fine-Grained Evaluation
+Framework for Open Data Quality and an Analysis of Open
+Data portals in Germany - https://arxiv.org/abs/2106.09590
 
 ## Standards
 
@@ -41,4 +44,4 @@
 ## Muster-Dienstanweisung
 
 
-* 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertgal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
+* 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
