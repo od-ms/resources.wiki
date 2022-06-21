@@ -27,3 +27,7 @@
 ## Lizenzen
 
 * 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
+
+## Muster-Dienstanweisung
+
+* 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertgal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
