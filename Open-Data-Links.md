@@ -32,6 +32,8 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
   * Durch den Data Package Creator können die benötigten JSON-Dateien interaktiv erstellt werden: https://create.frictionlessdata.io
   * Auf Dathub.io können bestehende Frictionless Datapackages interaktiv erkundet werden: https://datahub.io/
 * **Smart Data Models** - https://smartdatamodels.org
+* **LinkML & Schemasheets** - https://linkml.io/schemasheets
+  * Mit LinkML (Modellierungssprache) können Schemata (Modelle) in YAML oder Excel (="Schemasheets") erstellt werden. Es gibt viel Dokumentation, etwas Beispielcode und Tooling.
 
 ## Datenschutz
 
