@@ -8,6 +8,7 @@
   * Selbst zusammengetragene Links im Musterklauseln-Repository - https://github.com/od-ms/datennutzungsklauseln-muster/issues/18
 
 ## Daten
+* 12/2022 - **Datensouveränität und Open Data: Praxisleitfaden** (Open.NRW/CIO NRW) - Nachschlagewerk bei rechtlichen Fachfragen rund um die Veröffentlichung von Open Data, außerdem Musterklauseln für Verträge, um Datenzugriff auch bei eigekauften IT-Dienstleistungen sicherzustellen - https://open.nrw/datensouveraenitaet-praxisleitfaden 
 
 * 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
 
