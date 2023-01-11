@@ -17,6 +17,10 @@
 * 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
 
 * 02/2021 - **Hochwertige Datensätze in Deutschland** (Studie im Auftrag des Bundesministeriums für Wirtschaft und Energie BMWi) - https://www.bmwi.de/Redaktion/DE/Publikationen/Studien/studie-hochwertige-datensaetze-in-deutschland.html
+## Geodaten
+
+* 05/2022 - **Informationsfreiheit – IFG und UIG des Bundes, Texte und Erläuterungen (Info 2)** - https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO2.html
+* 01/2014 - **Behördenleitfaden zum Datenschutz bei Geodaten und -diensten** - https://www.imagi.de/SharedDocs/downloads/Webs/IMAGI/DE/Veroeffentlichungen/behoerdenleitfaden.html
 
 ## Metadaten
 
