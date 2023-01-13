@@ -15,3 +15,9 @@ https://opencode.de/
 ## OZG-Dashboard 
 Das "Dashboard Digitale Verwaltung" macht Stand der OZG-Umsetzung für die Öffentlichkeit transparent: Welche Fortschritte bei der Verwaltungsdigitalisierung wurden bereits erreicht und wo ist noch Nachholbedarf. Es geht um OZG-Umsetzung & weitere Digitalisierungsprojekte in der öffentlichen Verwaltung. Visualisierung geschieht durch datenbasierte Informationsvermittlung in drei Rubriken: Digitale Services, Infrastruktur und Digitale Identität.
 https://dashboard.ozg-umsetzung.de/
+
+# Zivilgesellschaftliche Initiativen
+* CorrelAid - "Data Science for Good." - https://correlaid.org/
+* CORRECTIV – Recherchen für die Gesellschaft - Gemeinnützige & unabhängige Redaktion - https://correctiv.org
+
+
