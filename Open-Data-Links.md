@@ -47,8 +47,8 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Lizenzen
 
 * 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
+* 07/2019 **Leitfaden: Rechtsfragen bei Open Science** - Sehr umfassendes Kompendium für Spezialfragen - https://openscience.hamburg.de/de/beratung/ 
 
 ## Muster-Dienstanweisung
-
 
 * 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
