@@ -22,6 +22,9 @@
 * 05/2022 - **Informationsfreiheit – IFG und UIG des Bundes, Texte und Erläuterungen (Info 2)** - https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO2.html
 * 01/2014 - **Behördenleitfaden zum Datenschutz bei Geodaten und -diensten** - https://www.imagi.de/SharedDocs/downloads/Webs/IMAGI/DE/Veroeffentlichungen/behoerdenleitfaden.html
 
+* 11/2020 - **Open Data Handbuch der DZT** - Knowledge Graphs werden erklärt, Unterschied Relationalen Datenbanken und Graph Datenbanken, Wichtigkeit von Datenarchitektur und strukturierte Daten - https://open-data-germany.org/handbuch-open-data
+
+
 ## Metadaten
 
 * 06/2022 - **DCAT-AP.de Metadaten - Inkl. Tipps zum korrekten Ausfüllen** (Vortragsfolien Mila Frerichs) - https://offenedatenberatung.de/presentationen/open-data-vernetzungstreffen/metadaten/
