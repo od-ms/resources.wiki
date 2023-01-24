@@ -7,7 +7,9 @@
 * Linksammlung Digitale Souveränität / Datensouveränität
   * Selbst zusammengetragene Links im Musterklauseln-Repository - https://github.com/od-ms/datennutzungsklauseln-muster/issues/18
 
+
 ## Daten
+
 * 12/2022 - **Datensouveränität und Open Data: Praxisleitfaden** (Open.NRW/CIO NRW) - Nachschlagewerk bei rechtlichen Fachfragen rund um die Veröffentlichung von Open Data, außerdem Musterklauseln für Verträge, um Datenzugriff auch bei eigekauften IT-Dienstleistungen sicherzustellen - https://open.nrw/datensouveraenitaet-praxisleitfaden 
 
 * 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
@@ -17,12 +19,14 @@
 * 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
 
 * 02/2021 - **Hochwertige Datensätze in Deutschland** (Studie im Auftrag des Bundesministeriums für Wirtschaft und Energie BMWi) - https://www.bmwi.de/Redaktion/DE/Publikationen/Studien/studie-hochwertige-datensaetze-in-deutschland.html
+
+* 11/2020 - **Open Data Handbuch der DZT** - Knowledge Graphs werden erklärt, Unterschied Relationalen Datenbanken und Graph Datenbanken, Wichtigkeit von Datenarchitektur und strukturierte Daten - https://open-data-germany.org/handbuch-open-data
+
+
 ## Geodaten
 
 * 05/2022 - **Informationsfreiheit – IFG und UIG des Bundes, Texte und Erläuterungen (Info 2)** - https://www.bfdi.bund.de/SharedDocs/Downloads/DE/Broschueren/INFO2.html
 * 01/2014 - **Behördenleitfaden zum Datenschutz bei Geodaten und -diensten** - https://www.imagi.de/SharedDocs/downloads/Webs/IMAGI/DE/Veroeffentlichungen/behoerdenleitfaden.html
-
-* 11/2020 - **Open Data Handbuch der DZT** - Knowledge Graphs werden erklärt, Unterschied Relationalen Datenbanken und Graph Datenbanken, Wichtigkeit von Datenarchitektur und strukturierte Daten - https://open-data-germany.org/handbuch-open-data
 
 
 ## Metadaten
