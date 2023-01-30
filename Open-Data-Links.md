@@ -46,6 +46,8 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 * **Smart Data Models** - https://smartdatamodels.org
 * **LinkML & Schemasheets** - https://linkml.io/schemasheets
   * Mit LinkML (Modellierungssprache) können Schemata (Modelle) in YAML oder Excel (="Schemasheets") erstellt werden. Es gibt viel Dokumentation, etwas Beispielcode und Tooling.
+* "Algorithmregister" definiert einen Standard zur Beschreibung von "algorithmischen Werkzeugen". Diese Liste kann von öffentlichen Einrichtungen ausgefüllt werden, um Transparenz darüber zu schaffen, wo Entscheidungen in Kommunalverwaltungen durch Algorithmen unterstützt/beeinflusst/getroffen werden - https://www.algorithmregister.org/
+* **Schema.Org** - DER Standard für Meta-Daten - https://schema.org
 
 ## Datenschutz
 
