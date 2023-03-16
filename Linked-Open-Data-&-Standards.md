@@ -13,7 +13,7 @@
   * Es gibt bereits Tools, die beim Erzeugen und beim Anwenden dieses Formats unterstützen, sowie Programmierbibliotheken für gängige Priogrammiersprachen. Beispiele: 
   * Durch den Data Package Creator können die benötigten JSON-Dateien interaktiv erstellt werden: https://create.frictionlessdata.io
   * Auf Dathub.io können bestehende Frictionless Datapackages interaktiv erkundet werden: https://datahub.io/
-  * FRAGE: Wie unterscheidet sich Frictionless Data vom W3C "Model for Tabular Data and Metadata on the Web"? Siehe https://www.w3.org/TR/2015/REC-tabular-data-model-2015121
+  * FRAGE: Wie unterscheidet sich Frictionless Data vom W3C "Model for Tabular Data and Metadata on the Web"? Siehe https://www.w3.org/TR/2015/REC-tabular-data-model-2015121 -> Antwort: Es unterscheidet sich nun mal. Rufus Pollock hatte versucht, die Standards näher zusammenzubringen, aber die Frictionless "Group" wollte nicht und hat die Vorschläge in einer Telko abgelehnt: https://github.com/w3c/csvw/issues/702 ("[...]does not have wide support in the Working Group as continuing discussion will threaten eventual success of the group")
 * **Smart Data Models** - https://smartdatamodels.org
 * **LinkML & Schemasheets** - https://linkml.io/schemasheets
   * Mit LinkML (Modellierungssprache) können Schemata (Modelle) in YAML oder Excel (="Schemasheets") erstellt werden. Es gibt viel Dokumentation, etwas Beispielcode und Tooling.
