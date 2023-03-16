@@ -40,9 +40,11 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 
 * **Frictionless Data** - https://frictionlessdata.io
   * Der Ansatz erscheint sinnvoll: Die Originaldaten können im CSV-Format bleiben und müssen nicht angepasst werden. Statt dessen werden JSON-Dateien dazugelegt. Durch deren standardisiertes Metadatenformat werden die Inhalte der CSV-Dateien näher beschrieben.
+  * Das Format eignet sich in gewisser Weise für Linked Open Data, da auch RDF-Verlinkungen eingebaut werden können: https://specs.frictionlessdata.io/table-schema/#rich-types
   * Es gibt bereits Tools, die beim Erzeugen und beim Anwenden dieses Formats unterstützen, sowie Programmierbibliotheken für gängige Priogrammiersprachen. Beispiele: 
   * Durch den Data Package Creator können die benötigten JSON-Dateien interaktiv erstellt werden: https://create.frictionlessdata.io
   * Auf Dathub.io können bestehende Frictionless Datapackages interaktiv erkundet werden: https://datahub.io/
+  * FRAGE: Wie unterscheidet sich Frictionless Data vom W3C "Model for Tabular Data and Metadata on the Web"? Siehe https://www.w3.org/TR/2015/REC-tabular-data-model-2015121
 * **Smart Data Models** - https://smartdatamodels.org
 * **LinkML & Schemasheets** - https://linkml.io/schemasheets
   * Mit LinkML (Modellierungssprache) können Schemata (Modelle) in YAML oder Excel (="Schemasheets") erstellt werden. Es gibt viel Dokumentation, etwas Beispielcode und Tooling.
