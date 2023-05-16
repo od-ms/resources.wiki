@@ -1,0 +1,11 @@
+# Dürfen bei Open Data Datensätzen auch Namen von Personen genannt werden und wenn ja, welche? 
+
+Laut DSGVO können in folgenden Fällen personenbezogene Daten bzw. Namen genannt werden:
+* Wenn die Verarbeitung zu **journalistischen, wissenschaftlichen, künstlerischen oder literarischen Zwecken** erfolgt - DSGVO Kapitel IX "Vorschriften für besondere Verarbeitungssituationen", Artikel 85 - https://www.datenschutzexperte.de/gesetzestext-eu-dsgvo/artikel-85/
+* **Namen in amtlichen Dokumenten**, die sich im Besitz einer Behörde oder einer öffentlichen Einrichtung oder einer privaten Einrichtung zur Erfüllung einer im öffentlichen Interesse liegenden Aufgabe befinden - DSGVO Kapitel IX "Vorschriften für besondere Verarbeitungssituationen", Artikel 86 - https://www.datenschutzexperte.de/gesetzestext-eu-dsgvo/artikel-86/
+* **Namen Verstorbener** - "Diese Verordnung gilt nicht für die personenbezogenen Daten Verstorbener." - DSGVO Erwägungsgrund 27 - https://www.dr-datenschutz.de/datenschutz-nach-dem-tod-dsgvo-rechte-fuer-verstorbene/
+* Namen von Personen, wenn diese eine **schriftliche Einverständniserklärung** für die entsprechende Datenweiterverarbeitung gegeben haben. - DSGVO Artikel 7 - https://dejure.org/gesetze/DSGVO/7.html
+
+Beim Thema *Öffentliches Interesse*:
+* "Wenn das Informationsinteresse der Öffentlichkeit überwiegt" - Das in den Art. 1 Abs. 1, 2 Abs. 1 GG verankerte allgemeine Persönlichkeitsrecht wird nicht grenzenlos gewährt. Vielmehr ist bei jeder Äußerung, welche Inhalt einer Medienberichterstattung ist, eine umfangreiche Interessenabwägung dahingehend vorzunehmen, ob im Einzelfall das Persönlichkeitsrecht des Betroffenen auf der einen Seite oder das Informationsinteresse der Öffentlichkeit und die Pressefreiheit auf der anderen Seite schützenswerter sind und somit Vorrang haben. - https://www.anwalt.de/rechtstipps/namensnennung-in-zeitungsberichten-und-online-artikeln-unzulaessige-prangerwirkung_090344.html
+
