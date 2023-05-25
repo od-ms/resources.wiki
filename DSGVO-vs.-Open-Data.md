@@ -12,3 +12,7 @@ Beim Thema *Öffentliches Interesse*:
 
 Bei *Verpflichtung* zur Nennung:
 * Es gibt auch den relativ seltenen Fall, dass die Nennung der personenbezogenen Daten gesetzlich vorgeschrieben ist. Beispiel Vergütungsoffenlegungsgesetz in Schleswig-Holstein, in dem Namensnennung vorgeschrieben ist: https://www.gesetze-rechtsprechung.sh.juris.de/perma?j=VergOfflG_SH_!_2 
+
+Zu beachten sind folgende Einschränkungen: 
+* Art. 9 Abs. 2 lit. e hilft nur weiter, wenn die Künstler selbst veröffentlicht haben; nicht wenn sie in die Veröffentlichung durch Dritte eingewilligt haben. In diesem Fall ist ARt. 9 Abs. 2 lit a DSGVO maßgeblich.
+* Art. 85 DSGVO ist eine Öffnungsklausel, aus der noch nichts über die Rechtmäßigkeit einer Veröffentlichung folgt. 
