@@ -1,4 +1,16 @@
-# Dürfen bei Open Data Datensätzen auch Namen von Personen genannt werden und wenn ja, welche? 
+# Relevante Gesetze
+
+Regelt u.a. die Weiternutzung:
+* [Datennutzungsgesetz ](https://de.wikipedia.org/wiki/Datennutzungsgesetz)(DNG) (löst das [Informationsweiterverwendungsgesetz IWG](https://de.wikipedia.org/wiki/Informationsweiterverwendungsgesetz) ab)
+
+Regelt Auskunftsansprüche:
+* [Informationsfreiheitsgesetz ](https://de.wikipedia.org/wiki/Informationsfreiheitsgesetz)(IFG, auch in NRW)
+* [Umweltinformationsgesetz ](https://de.wikipedia.org/wiki/Umweltinformationsgesetz)(UIG, auch in NRW)
+* [Verbraucherinformationsgesetz ](https://www.bmjv.de/DE/Verbraucherportal/Verbraucherinformation/VIG/Verbraucherinformationsgesetz_node.html)(VIG)
+
+# Thema: DSGVO 
+
+## Dürfen bei Open Data Datensätzen auch Namen von Personen genannt werden und wenn ja, welche? 
 
 Laut DSGVO können in folgenden Fällen personenbezogene Daten bzw. Namen genannt werden:
 * Wenn die betroffene Person die Daten **offensichtlich öffentlich** gemacht hat - DSGVO Kapitel II "Grundsätze", Artikel 9, Absatz 2 e) - https://dsgvo-gesetz.de/art-9-dsgvo/
