@@ -1,12 +1,18 @@
 # Relevante Gesetze
 
-Regelt u.a. die Weiternutzung:
+Die Weiternutzung bereits veröffentlichter Daten wird geregelt durch:
 * [Datennutzungsgesetz ](https://de.wikipedia.org/wiki/Datennutzungsgesetz)(DNG) (löst das [Informationsweiterverwendungsgesetz IWG](https://de.wikipedia.org/wiki/Informationsweiterverwendungsgesetz) ab)
+(Außerdem werden weitere Dinge über das DNG geregelt) 
 
-Regelt Auskunftsansprüche:
+Auskunftsansprüche werden geregelt durch:
 * [Informationsfreiheitsgesetz ](https://de.wikipedia.org/wiki/Informationsfreiheitsgesetz)(IFG, auch in NRW)
 * [Umweltinformationsgesetz ](https://de.wikipedia.org/wiki/Umweltinformationsgesetz)(UIG, auch in NRW)
 * [Verbraucherinformationsgesetz ](https://www.bmjv.de/DE/Verbraucherportal/Verbraucherinformation/VIG/Verbraucherinformationsgesetz_node.html)(VIG)
+  * Durch dieses Gesetz erhalten VerbraucherInnen Zugang zu Informationen über Lebensmittel- / Futtermittel 
+  * und über "Verbraucherprodukte", also ungefähr alles was man als Verbraucher so kaufen kann. 
+  * Das soll den Markt transparenter machen und Schutz der VerbraucherInnen erhöhen.
+* [E-Government-Gesetz §12a](https://www.gesetze-im-internet.de/egovg/__12a.html) (EGovG, auch in NRW)
+
 
 # Thema: DSGVO 
 
