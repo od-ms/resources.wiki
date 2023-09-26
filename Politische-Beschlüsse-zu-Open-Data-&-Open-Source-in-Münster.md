@@ -1,5 +1,7 @@
 Infos zur Open-Data-Initiative der Stadtverwaltung Münster, bzw. zu den relevanten Ratsbeschlüssen: 
 
+# Open Data 
+
 ## 1. Ratsbeschluss V/0154/2018 "Open Data und Apps"
 Nachdem 2017 ein Open-Data-Förderprojekt der Landes NRW zum Thema "Open Data zur Lebenslage Familie" in Münster erfolgreich lief, gab es 2018 folgenden Beschluss: 
 
@@ -20,7 +22,7 @@ Aus den "nächsten Maßnahmen":
 * Kooperation mit anderen kommunalen IT-Dienstleistern bei der citeq Weitere **Motivation von kommerziellen App-Herstellern und der „community“**
 * **Systematische Open Data-Identifizierung** und Darstellung als Open Data-Landkarte (Meta-Daten) um die **Nutzung sowohl für Dritte als auch in der Stadtverwaltung transparent zu gestalten und somit die Verwendung zu erhöhen**.
 
-## 2. Digitalisierungsstrategie
+## 2. Digitalisierungsstrategie (V/0989/2017/1)
 Außerdem gibt es die Digitalisierungsstrategie der Stadtverwaltung:
 
 Text:\
@@ -34,6 +36,8 @@ Darin steht als Vision:
 sichergestellt, dass sämtliche nicht schutzwürdigen Daten in einer OpenData-Plattform
 veröffentlicht werden, deren Daten automatisiert von den OpenData-Plattformen der
 Landesverwaltung (Open.NRW), des Bundes und der EU genutzt werden können.
+
+# Open Source
 
 ## Ratsbeschluss V/0951/2018 (Betriebsausschuss citeq) zum Thema Open Source
 
