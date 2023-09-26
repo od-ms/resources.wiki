@@ -34,3 +34,7 @@ Darin steht als Vision:
 sichergestellt, dass sämtliche nicht schutzwürdigen Daten in einer OpenData-Plattform
 veröffentlicht werden, deren Daten automatisiert von den OpenData-Plattformen der
 Landesverwaltung (Open.NRW), des Bundes und der EU genutzt werden können.
+
+## Ratsbeschluss V/0951/2018 zum Thema Open Source
+
+https://www.stadt-muenster.de/sessionnet/sessionnetbi/to0050.php?__ktonr=186100
