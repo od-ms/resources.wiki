@@ -1,22 +1,26 @@
 Infos zur Open-Data-Initiative der Stadtverwaltung Münster, bzw. zu den relevanten Ratsbeschlüssen: 
 
-**1. "Open Data und Apps"**\
+## 1. "Open Data und Apps"
 Nachdem 2017 ein Open-Data-Förderprojekt der Landes NRW zum Thema "Open Data zur Lebenslage Familie" in Münster erfolgreich lief, gab es 2018 folgenden Beschluss: 
 
 Ratsvorlage „Digitale Stadt Münster - Open Data und Apps“\
 https://www.stadt-muenster.de/sessionnet/sessionnetbi/vo0050.php?__kvonr=2004042838
 
-Darin wird in den „Open Data Gründsätzen“ gesagt: 
-* Stets aktuelle Daten aus definierten Datenquellen der Verwaltung mit – zur Reduzierung von
-Aufwänden - automatisierter Daten-Aktualisierungen, z. B. aus dem Finanzwesen, dem Ratsin-
-formationssystem und dem Bürgerinformationssystem des einzuführenden Anfrage- und An-
-tragsmanagement.
-* Bei jeder Einführung eines neuen IT-Verfahrens wird Open Data „mit gedacht“, die Entscheidung
-über die tatsächliche – mit Aufwand verbundene - Bereitstellung der Daten erfolgt auf Basis ei-
-ner gleichzeitigen Kosten-Nutzen-Abwägung; Nutzen kann auch die Förderung von Start-Ups
-oder die positive Wahrnehmung der Stadt Münster sein.
+Der Rat beschloss einstimmig: (Quelle: "Beratungen -> Rat 14.03.2018 -> Niederschrift")
+1. Der Rat bestätigt die in der Begründung genannten **‚Open Data-Grundsätze‘** (Anlage 5 der Originalniederschrift - Punkt Open Data-Grundsätze)."
+2. Der Rat beauftragt die Verwaltung, die gestartete Open Data-Initiative fortzusetzen und die in der Begründung genannten **‚Nächsten Maßnahmen‘** (Anlage 5 der Originalniederschrift - Punkt Nächste Maßnahmen) vorzunehmen. In 2018 stehen dafür im Wirtschaftsplan der citeq 59.500 € zur Verfügung bzw. werden im internen Budget aufgefangen, in 2019ff werden jährlich 119.000 € im städtischen Haushaltsplan eingestellt.
 
-**2. Digitalisierungsstrategie**\
+Aus den „Open Data Gründsätzen“ (Quelle: "Informationen -> Dokumente -> Beschlussvorlage"): 
+* **Bei jeder Einführung eines neuen IT-Verfahrens wird Open Data „mit gedacht“**, die Entscheidung über die tatsächliche – mit Aufwand verbundene - Bereitstellung der Daten erfolgt auf Basis einer gleichzeitigen Kosten-Nutzen-Abwägung; Nutzen kann auch die Förderung von Start-Ups oder die positive Wahrnehmung der Stadt Münster sein.
+* Die Wahrnehmung der offenen Daten erfolgt zumeist über Apps oder Anwendungen; daher ist die **Förderung von App-Entwicklung** sinnvoll, weil sie die Wahrnehmung und damit den Wert der offenen Daten steigern.
+* **Stets aktuelle Daten aus definierten Datenquellen der Verwaltung** mit – zur Reduzierung von Aufwänden - automatisierter Daten-Aktualisierungen, z. B. aus dem Finanzwesen, dem Ratsinformationssystem und dem Bürgerinformationssystem des einzuführenden Anfrage- und Antragsmanagement.
+
+Aus den "nächsten Maßnahmen": 
+* Weitere **Motivation der Ämter und Einrichtungen zur Hebung ihrer Datenschätze** und gemeinsame systematische Prüfung der Fachverfahren auf zusätzliche Open Data Potentiale.
+* Kooperation mit anderen kommunalen IT-Dienstleistern bei der citeq Weitere **Motivation von kommerziellen App-Herstellern und der „community“**
+* **Systematische Open Data-Identifizierung** und Darstellung als Open Data-Landkarte (Meta-Daten) um die **Nutzung sowohl für Dritte als auch in der Stadtverwaltung transparent zu gestalten und somit die Verwendung zu erhöhen**.
+
+## 2. Digitalisierungsstrategie
 Außerdem gibt es die Digitalisierungsstrategie der Stadtverwaltung:
 
 Text:\
