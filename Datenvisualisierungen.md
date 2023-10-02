@@ -2,6 +2,7 @@
 
 ## Redash
 * **Installation:** Sehr einfach (Vorgefertigtes Script mit Docker Compose)
+  * Installationsanleitung: https://computingforgeeks.com/install-redash-data-visualization-dashboard-on-ubuntu/?expand_article=1 - Achtung das Skript hat bei mir eine alte Version (8.xx) installiert, ggf. muss man noch die Docker-compose Datei anpassen!
 * **Datenquellen**: JSON hat Einschränkungen
 * **Visualisierungen**: Eingeschränkte Möglichkeiten
 
