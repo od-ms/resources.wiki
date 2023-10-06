@@ -23,3 +23,8 @@ Tabellarische Daten in RDF umwandeln:
   * Mit LinkML (Modellierungssprache) können Schemata (Modelle) in YAML oder Excel (="Schemasheets") erstellt werden. Es gibt viel Dokumentation, etwas Beispielcode und Tooling.
 * "Algorithmregister" definiert einen Standard zur Beschreibung von "algorithmischen Werkzeugen". Diese Liste kann von öffentlichen Einrichtungen ausgefüllt werden, um Transparenz darüber zu schaffen, wo Entscheidungen in Kommunalverwaltungen durch Algorithmen unterstützt/beeinflusst/getroffen werden - https://www.algorithmregister.org/
 * **Schema.Org** - DER Standard für Meta-Daten - https://schema.org
+
+## Initiativen der EU-Kommission
+
+* **SEMIC Support Center** will öffentlichen Verwaltungen helfen, ihre Erfahrungen untereinander auszutauschen und sich gegenseitig bei der Verwirklichung des Datenbinnenmarktes zu unterstützen. Es gibt Spezifikationen, Piloten, Toolkits, Knowledge Hub, Vocabularies auf Github, etc - https://joinup.ec.europa.eu/collection/semic-support-centre
+* **Data Spaces** Knowledge Base: https://dssc.eu/page/knowledge-base
