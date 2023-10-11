@@ -3,13 +3,22 @@
 ## Redash
 * **Installation:** Sehr einfach (Vorgefertigtes Script mit Docker Compose)
   * Installationsanleitung: https://computingforgeeks.com/install-redash-data-visualization-dashboard-on-ubuntu/?expand_article=1 - Achtung das Skript hat bei mir eine alte Version (8.xx) installiert, ggf. muss man noch die Docker-compose Datei anpassen!
-* **Datenquellen**: Man kann externe Datenquellen per HTTP nutzen: JSON, CSV, Excel(!). 
-* **Datenkonvertierung**: Falls die Daten nicht das passende Format zur Erstellung einer Visualisierung haben, kann man per neue Datenquelle "Query Results" auch bestehende externe Datenquellen mit SQL konvertieren: https://redash.io/help/user-guide/querying/query-results-data-source
-* **Visualisierungen: Sehr umfangreiche** Möglichkeiten
+* **Datenquellen**: ⭐⭐ Man kann externe Datenquellen per HTTP nutzen: JSON, CSV, Excel(!). 
+* **Datenkonvertierung**: ⭐⭐ Falls die Daten nicht das passende Format zur Erstellung einer Visualisierung haben, kann man per neue Datenquelle "Query Results" auch bestehende externe Datenquellen mit SQL konvertieren: https://redash.io/help/user-guide/querying/query-results-data-source
+* ⭐ **Visualisierungen: Umfangreiche** Möglichkeiten
   * Vordefinierte Parameter für die Visualisierungen erstellen: https://redash.io/help/user-guide/querying/query-parameters
   * Filter erstellen: https://redash.io/help/user-guide/querying/query-filters
+  * ⭐⭐ Öffentliche Dashboards mit 1 Click erstellen
 * Nachteile: 
   * GeoJson lassen sich nicht so gut verarbeiten, da lat und long nicht in getrennten Feldern stehen.
+
+## Apache Superset
+* ⭐⭐ **Visualisierungen: SEHR Umfangreich** -- aber auch sehr komplex zu bedienen
+* **Installation:** Einfach mit Docker Compose
+  * Installationsanleitung: https://superset.apache.org/docs/installation/installing-superset-using-docker-compose - man muss explizit 3.0.0 angeben, um nicht eine ur-alte Version zu bekommen.
+* **Datenquellen:** 🥵 Nur Datenbanken, keine CSV oder JSON Dateien per HTTP. Man benötigt also zusätzlich ein ELT Tool wie z.B. meltano.
+* **Dashboards:** 🥵🥵🥵 Keine öffentlichen Dashboards möglich, bzw nur so halbgar über Tricks mit den Benutzerrechten..
+
 
 # weitere
 Open Source
@@ -20,6 +29,6 @@ Open Source
     Lightdash
     Chartbrew
     Metabase
-    Apache Superset
+    
     Jupyter Notebook
     CKAN bekommt bald ein Visualisierungsmodul mit Plotly
