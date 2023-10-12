@@ -20,8 +20,7 @@
 * **Dashboards:** 🥵🥵🥵 Keine öffentlichen Dashboards möglich, bzw nur so halbgar über Tricks mit den Benutzerrechten..
 
 
-# weitere
-Open Source
+# Weitere Ideen / OSS Projekte
 
     Kibana, Grafana => vmtl. zu technisch & speziell?
     Limbas Open Source
@@ -29,6 +28,11 @@ Open Source
     Lightdash
     Chartbrew
     Metabase
-    
     Jupyter Notebook
+    EDA - Web application for data analysis and visualization. (https://github.com/jortilles/EDA
+
+Ebenfalls berücksichtigenswert:
+
     CKAN bekommt bald ein Visualisierungsmodul mit Plotly
+    https://www.piveau.de/
+    modul-f low code 
