@@ -1,4 +1,14 @@
-# Open-Source-Software zum Visualisieren von Daten
+# Open-Source-Software zum Auswerten/Visualisieren von Daten
+
+Die folgende Auswertung berücksichtigt die Anforderungen, die sich für die Visualisierung von Open-Data-Datensätzen des DKAN-Datenportals ergeben.
+
+Es gibt einige Features, die solche Systeme haben können, die für die Betrachtung irrelevant sind:
+* Anbindung an Unternehmens-Benutzermanagement (LDAP, ..)
+* Auswertungen erstellen mit "LOW-Code" (keine SQL-Eingabe notwendig)
+
+Unsere "Must-have"-Anforderungen: 
+* Die Möglichkeit zur Einbindung externer Datenquellen (z.B. CSV-Dateien per https)
+* Öffentlich zugreifbare Dashboards erstellen können, die ohne Benutzeranmeldung abrufbar sind
 
 ## Redash
 * **Installation:** Sehr einfach (Vorgefertigtes Script mit Docker Compose)
