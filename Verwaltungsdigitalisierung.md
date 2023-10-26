@@ -6,3 +6,12 @@
 
 * (2022/06) https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Downloads/_dateien/linux-studie.html -  Thema: Der digital souveräne Verwaltungsarbeitsplatz - Studie "Linux-Arbeitsplatz für die öffentliche Verwaltung" aus Schleswig-Holstein
 * (2023/04) https://osb-alliance.de/pressemitteilungen/gutachten-zur-vorrangigen-beschaffung-von-open-source-software - OSBA: "Gutachten zur vorrangigen Beschaffung von Open Source Software" mit Vorschlägen zu gesetzlichen Formulierungen auf Bundesebene
+
+## Warum ist Excel nicht zur Datenspeicherung geeignet?
+
+* Kein Zugriffsmanagement, mangelnde Zugriffssicherheit
+* Fehlende Nachverfolgbarkeit von Änderungen
+* Keine zentrale Datenhaltung
+* Fehleranfällig, Gefahr von ungewollten Änderungen
+* Keine Datenvalidierung
+* Systemsicherheit gefährdet durch Excel-Macros
