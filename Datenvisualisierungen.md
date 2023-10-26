@@ -29,17 +29,24 @@ Unsere "Must-have"-Anforderungen:
 * **Datenquellen:** 🥵 Nur Datenbanken, keine CSV oder JSON Dateien per HTTP. Man benötigt also zusätzlich ein ELT Tool wie z.B. meltano.
 * **Dashboards:** 🥵🥵🥵 Keine öffentlichen Dashboards möglich, bzw nur so halbgar über Tricks mit den Benutzerrechten..
 
+## Jupyter Notebooks
+
+* Für Jupyter Notebooks ist Python-Programmierung notwendig
+* Jupyter Notebooks sehen normalerweise recht technisch aus und nicht wie "Dashboards", es gibt verschiedene Möglichkeiten, das zu lösen: 
+  * "ipywidgets" - Tutorial-Video: https://www.youtube.com/watch?v=jKjFbvWugZA
+  * "Voilá" - Vortrag JupyterCon 2023: https://www.youtube.com/watch?v=Iuk6LmFQK18
+* **Datenquellen:** Hohe Flexibilität, sehr offenes Konzept durch Möglichkeit alle Python-Pakete zu nutzen.
+* **Dashboards:** 🥵🥵🥵 Scheint recht frickelig zu sein. Ggf. zu einem späteren Zeitpunkt nochmal genauer anschauen.
 
 # Weitere Ideen / OSS Projekte
 
     Kibana, Grafana => vmtl. zu technisch & speziell?
     Limbas Open Source
-    Redash
     Lightdash
     Chartbrew
     Metabase
-    Jupyter Notebook
     EDA - Web application for data analysis and visualization. (https://github.com/jortilles/EDA
+    R Shiny
 
 Ebenfalls berücksichtigenswert:
 
