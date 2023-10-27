@@ -27,7 +27,8 @@ Unsere "Must-have"-Anforderungen:
 * **Installation:** Einfach mit Docker Compose
   * Installationsanleitung: https://superset.apache.org/docs/installation/installing-superset-using-docker-compose - man muss explizit 3.0.0 angeben, um nicht eine ur-alte Version zu bekommen.
 * **Datenquellen:** 🥵 Nur Datenbanken, keine CSV oder JSON Dateien per HTTP. Man benötigt also zusätzlich ein ELT Tool wie z.B. meltano.
-* **Dashboards:** 🥵🥵🥵 Keine öffentlichen Dashboards möglich, bzw nur so halbgar über Tricks mit den Benutzerrechten..
+* **Dashboards:**  Öffentlichen Dashboards scheinen möglich, s.u. (..aber Dokumentation nur mittelgut)
+* **Beispiel, wie andere das nutzen:** https://plattform.wattbewerb.de/ranking (auf eine Stadt klicken)
 
 ## Jupyter Notebooks
 
