@@ -21,3 +21,11 @@ https://dashboard.ozg-umsetzung.de/
 * CORRECTIV – Recherchen für die Gesellschaft - Gemeinnützige & unabhängige Redaktion - https://correctiv.org
 * Open Knowledge Foundation - "Open Data Knowledge Hub" - https://opendata.okfn.de
 
+# Im Klima-Umfeld
+
+| Name | Webseite| Träger | Datenquellen / Infos |
+| ----------- | ----------- | ----------- | ----------- | 
+| SDG-Portal| https://sdg-portal.de | Bertelsmann Stiftung | Bundesnetzagentur, Statistische Ämter der Bundes und der Länder, etc |
+| Klimadashboard.org | https://klimadashboard.de | Verein aus österreich | Nur landesweite Daten |
+| Wattbewerb | https://wattbewerb.de | Ehrenamtlicher Verein |  Nutzt Daten des Marktstammdatenregister |
+
