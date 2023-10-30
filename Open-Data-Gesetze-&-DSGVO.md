@@ -13,6 +13,21 @@ Auskunftsansprüche werden geregelt durch:
   * Das soll den Markt transparenter machen und Schutz der VerbraucherInnen erhöhen.
 * [E-Government-Gesetz §12a](https://www.gesetze-im-internet.de/egovg/__12a.html) (EGovG, auch in NRW)
 
+# Hochwertige Datensätze - High Value Datasets "HVD"
+
+Die [Durchführungsverordnung der EU zur Richtlinie (EU) 2019/1024](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32023R0138&from=EN#d1e213-43-1) kommt nach einer Übergangszeit von 16 Monaten am 9. Juni 2024 zur Anwendung. [Mehr auf der Infoseite von govdata.de](https://www.govdata.de/neues/-/blogs/hochwertige-datensatze).
+ 
+> Als hochwertig werden Datensätze angesehen, die "einem besonderen Potenzial für die Erzielung sozioökonomischer Vorteile in Verbindung mit harmonisierten Bedingungen für die Weiterverwendung" haben. Die Daten sollen in maschinenlesbaren Formaten über Anwendungsprogrammierschnittstellen (APIs) und Massen-Downloads bereitgestellt werden.
+
+Die Datensätze werden in 6 Kategorien eingeteilt:
+* Georaum 
+* Erdbeobachtung und Umwelt 
+* Meteorologie 
+* Statistik 
+* Unternehmen und Eigentümerschaft von Unternehmen 
+* Mobilität 
+
+Meinung: *Das Thema ‚High Value Datasets‘ [wird im **Open Data Fachforum** des BVA 01/2024 behandelt werden](https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html), mit Beteiligung des für diesen Rechtsakt federführende Bundesministerium für Wirtschaft und Klimaschutz (BMWK). So lange sollte man als Kommune abwarten. Viele der Hochwertigen Datensätze können durch Land und Bund bereitgestellt werden. Und auch die Daten, die von den Kommunen kommen müssen, ssollten zentral und in einheitlichen Formaten bereitgestellt werden, da sonst die Nachnutzung nicht oder nur sehr schwer möglich ist. Als einzelne Kommune tätig zu werden, bevor zu diesem Thema eine zentrale technische Vorgabe von Land und/oder Bund erfolgt ist, birgt daher große Gefahren von Fehlinvestitionen. Es benötigt Informationen zur zu nutzenden Infrastruktur und zu anzuwendenden technischen Standards.*  
 
 # Thema: DSGVO 
 
