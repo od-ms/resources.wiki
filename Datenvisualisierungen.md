@@ -30,14 +30,24 @@ Unsere "Must-have"-Anforderungen:
 * **Dashboards:**  Öffentlichen Dashboards scheinen möglich, s.u. (..aber Dokumentation nur mittelgut)
 * **Beispiel, wie andere das nutzen:** https://plattform.wattbewerb.de/ranking (auf eine Stadt klicken)
 
-## Jupyter Notebooks
+## Python + Jupyter Notebooks
 
 * Für Jupyter Notebooks ist Python-Programmierung notwendig
 * Jupyter Notebooks sehen normalerweise recht technisch aus und nicht wie "Dashboards", es gibt verschiedene Möglichkeiten, das zu lösen: 
   * "ipywidgets" - Tutorial-Video: https://www.youtube.com/watch?v=jKjFbvWugZA
   * "Voilá" - Vortrag JupyterCon 2023: https://www.youtube.com/watch?v=Iuk6LmFQK18
+  * **⭐Update⭐:** Solara soll eine gute Lösung sein, um mit JupyterNotebook ein Dashboard zu erstellen: https://solara.dev/ - https://solara.dev/docs/tutorial/jupyter-dashboard-part1
 * **Datenquellen:** Hohe Flexibilität, sehr offenes Konzept durch Möglichkeit alle Python-Pakete zu nutzen.
 * **Dashboards:** 🥵🥵🥵 Scheint recht frickelig zu sein. Ggf. zu einem späteren Zeitpunkt nochmal genauer anschauen.
+  * **To Do:** Hier erklärt Mark Topacio weitere Möglichkeiten, um Dashboards mit Jupyter Notebooks zu erstellen: https://www.marktopac.io/posts/2023-07-08-interactive-dashboards-in-python-2023
+
+## R + Shiny
+
+* Die Programmiersprache R ist sehr mächtig und benötigt tendenziell etwas weniger Code als Python, man kann fast von Low-Code sprechen.
+* **Features:**
+  * Reports generieren funktioniert relativ gut mit R im Zusammenspiel mit LaTex
+  * Zusammen mit der Bibliothek "Shiny" kann man gute Dashboards erstellen
+  * RStudio Server ist eine gute Lösung um direkt auf dem Server zu programmieren
 
 # Weitere Ideen / OSS Projekte
 
@@ -47,7 +57,6 @@ Unsere "Must-have"-Anforderungen:
     Chartbrew
     Metabase
     EDA - Web application for data analysis and visualization. (https://github.com/jortilles/EDA
-    R Shiny
 
 Ebenfalls berücksichtigenswert:
 
