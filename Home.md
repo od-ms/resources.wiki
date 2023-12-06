@@ -11,3 +11,4 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 
 * https://toolboxdatenkompetenz.de/ Toolbox Datenkompetenz
 * https://egov-campus.org/ EGov-Campus - Einige interessannte Kurse, z.B. "Open Data Literacy", "Informationsmanagement im öffentlichen Sektor", "ERP-Systeme in der öffentlichen Verwaltung", "Gestaltung der digitalen Transformation in der öffentlichen Verwaltung am Beispiel des OZG". Außerdem gibt es immer wieder spannende Vorträge zu Digitalisierungsthemen in der [Online-Ringvorlesung](https://egov-campus.org/ringvorlesung) 
+* https://data.europa.eu/de/academy Englischsprachiges E-learning Angebot der EU zum Thema Open Data und weiteren Datenthemen 
