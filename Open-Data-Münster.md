@@ -8,10 +8,10 @@
 |  Mai | **Open Government Week**  | Dezentral organisierte Themenwoche  | [open-government-deutschland.de](https://www.open-government-deutschland.de/)  |
 | Juni | **Digitaltag** | jährlich stattfindend, Motto "Digitalisierung gemeinsam gestalten" |  [digitaltag.eu](https://digitaltag.eu/) |
 | September | **Woche des bürgerschaftlichen Engagements**  | "Vielfalt und Bedeutung von Engagement sichtbar machen und würdigen"  | [www.engagement-macht-stark.de](https://www.engagement-macht-stark.de/) | 
-|  September | Freiwilligentag | Lokal organisiert von den Freiwilligenagenturen | [www.freiwilligenagentur-muenster.de](https://www.freiwilligenagentur-muenster.de/) |
+|  September | Freiwilligentag | Lokal organisiert von den Freiwilligenagenturen | [freiwilligenagentur-muenster.de](https://www.freiwilligenagentur-muenster.de/) |
 | Oktober | **Hacktoberfest** | Z.B. für lokale Open-Data-Hacking-Veranstaltungen | [hacktoberfest.com](https://hacktoberfest.com/) |
 | Oktober | **Codeweek** | Bundesweite Initiative, jährlich im Herbst, um Kinder und Jugendliche für die digitale Welt zu begeistern |[muensterland.codeweek.de](https://muensterland.codeweek.de/) |
-| Dezember | **Tag des Ehrenamts** | Jedes Jahr am 5. Dezember, zu Ehrenamt gehören auch auch Open Data Nutzer mit ihrem digitalen Engagement |[de.wikipedia.org/wiki/Internationaler_Tag_des_Ehrenamtes](https://de.wikipedia.org/wiki/Internationaler_Tag_des_Ehrenamtes) |
+| Dezember | **Tag des Ehrenamts** | Jedes Jahr am 5. Dezember, zu Ehrenamt gehören auch auch Open Data Nutzer mit ihrem digitalen Engagement |[de.wikipedia.org](https://de.wikipedia.org/wiki/Internationaler_Tag_des_Ehrenamtes) |
 | Januar | **Global Game Jam** | Ein Game Jam ähnelt einem Hackathon, bei dem Menschen für kurze Zeit zusammenkommen, um in 48h kleine Computerspiele zu programmieren. | [globalgamejam.org](https://globalgamejam.org) |
 
 ## Beispiele für Veranstaltungsformate
