@@ -6,6 +6,11 @@
 ## Was sind "Daten"?
 _Daten werden gemäß der geltenden Norm des internationalen Technologiestandards ISO/IEC 2382:2015 als eine wieder interpretierbare Darstellung von Information in formalisierter Art verstanden, die zur Kommunikation, Interpretation oder Verarbeitung geeignet sind. In der Informatik und Informationswissenschaft steht der Datenbegriff gemeinhin für maschinen-lesbare und digitale Repräsentation von Informationen, die innerhalb eines Bedeutungskontextes interpretiert werden müssen._
 
+## Open-Data-Austausch-Netzwerke 
+* [Das Kommunale Open-Data-Netzwerktreffen](https://www.bertelsmann-stiftung.de/de/unsere-projekte/daten-fuer-die-gesellschaft/projektnachrichten/das-kommunale-open-data-netzwerktreffen) der Bertelsmannstiftung, 1x im Jahr als Vor-Ort-Treffen im Barcamp-Format
+* Kommunales Open-Data-Netzwerk auf LinkedIn: https://www.linkedin.com/groups/14011243/
+* Open Data Forum des Kompetenzzentrum Open Data (CCOD) des Bundesverwaltungsamt BVA - https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html
+
 ## Weiterbildungsangebote / Mitarbeiterfortbildung
 
 ### Datenkompetenz
