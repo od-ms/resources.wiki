@@ -20,3 +20,6 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 ### Open Data 
 * https://data.europa.eu/de/academy - Englischsprachiges E-learning Angebot der EU zum Thema "Open Data" und weiteren Datenthemen 
 * https://opendata.okfn.de/books/open-data-grundlagen/page/leitfaden-und-einfuhrende-handreichungen - Open Data Starthilfe der Open Knowledge Foundation aus dem [Open Data Knowledge Hub](https://opendata.okfn.de/)
+
+### Künstliche Intelligenz
+* https://ki-campus.org - Die Lernplattform für Künstliche Intelligenz - KI zum Hören, Sehen und Mitmachen - Online-Kurse, Videos, Podcasts, Textbeiträge
