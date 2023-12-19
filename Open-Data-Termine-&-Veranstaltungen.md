@@ -47,6 +47,7 @@ Regelmäßiges Meetup
 ## Terminliste
 Veranstaltugen aus dem Open-Data-Umfeld, deren Besuch sich lohnt:
 * Regelmäßige [Open-Data-Netzwerktreffen](https://www.bertelsmann-stiftung.de/de/open-data-netzwerk) der Bertelsmannstiftung (online per Zoom)
+* Januar **Digital Social Summit** - Berlin und online - https://digital-social-summit.de/
 * März: **FOSSGIS-Konferenz** - im D-A-CH-Raum die führende Konferenz für Freie und Open Source Software für Geoinformationssysteme sowie für die Themen Open Data und OpenStreetMap, [fossgis-konferenz.de](https://fossgis-konferenz.de/)
 * (Juni?) **Bits & Bäume NRW** Konferenz 2023, [nrw.bits-und-baeume.org](https://nrw.bits-und-baeume.org/)
 * September: **Münsterhack** in Münster - Beim MÜNSTERHACK kommt die Tech-Szene in Münster zusammen und entwickelt gemeinsam Ideen und Prototypen, um die eigene Stadt noch lebenswerter zu machen, oft wird Open Data genutzt. [www.muensterhack.de](https://www.muensterhack.de/)
