@@ -46,10 +46,18 @@ Regelmäßiges Meetup
 
 ## Terminliste
 Veranstaltugen aus dem Open-Data-Umfeld, deren Besuch sich lohnt:
+* Regelmäßige [Open-Data-Netzwerktreffen](https://www.bertelsmann-stiftung.de/de/open-data-netzwerk) der Bertelsmannstiftung (online per Zoom)
 * März: **FOSSGIS-Konferenz** - im D-A-CH-Raum die führende Konferenz für Freie und Open Source Software für Geoinformationssysteme sowie für die Themen Open Data und OpenStreetMap, [fossgis-konferenz.de](https://fossgis-konferenz.de/)
-* (Juni?) Bits & Bäume NRW Konferenz 2023, [nrw.bits-und-baeume.org](https://nrw.bits-und-baeume.org/)
-* September: **Münsterhack** - Beim MÜNSTERHACK kommt die Tech-Szene in Münster zusammen und entwickelt gemeinsam Ideen und Prototypen, um die eigene Stadt noch lebenswerter zu machen, oft wird Open Data genutzt. [www.muensterhack.de](https://www.muensterhack.de/)
-* November?: **Forum Offene Stadt** - Größte Fachkonferenz zum Thema Open Government in Deutschland - [offenestadt.info](https://offenestadt.info/)
-* OKNRW Barcamp - "UnKonferenz" vom Offene Kommunen.NRW Institut e.V. - [oknrw.de](https://oknrw.de/)
-* Hackday Niederrhein - Vorträge, Experten-Workshops und Rundumverpflegung - [www.codeforniederrhein.de](https://www.codeforniederrhein.de/)
-* Bits & Bäume - Die Konferenz für Digitalisierung und Nachhaltigkeit - [bits-und-baeume.org](https://bits-und-baeume.org/)
+* (Juni?) **Bits & Bäume NRW** Konferenz 2023, [nrw.bits-und-baeume.org](https://nrw.bits-und-baeume.org/)
+* September: **Münsterhack** in Münster - Beim MÜNSTERHACK kommt die Tech-Szene in Münster zusammen und entwickelt gemeinsam Ideen und Prototypen, um die eigene Stadt noch lebenswerter zu machen, oft wird Open Data genutzt. [www.muensterhack.de](https://www.muensterhack.de/)
+* November?: **Forum Offene Stadt** in Hamburg - Größte Fachkonferenz zum Thema Open Government in Deutschland - [offenestadt.info](https://offenestadt.info/)
+* November?: **Smart Country Convention** (SCCON) in Berlin [www.smartcountry.berlin](https://www.smartcountry.berlin)
+
+Ohne festen Termin: 
+* **OKNRW Barcamp** - "UnKonferenz" vom Offene Kommunen.NRW Institut e.V. - [oknrw.de](https://oknrw.de/)
+* **Hackday Niederrhein** in Moers - Vorträge, Experten-Workshops und Rundumverpflegung - [www.codeforniederrhein.de](https://www.codeforniederrhein.de/)
+* **Bits & Bäume** - Die Konferenz für Digitalisierung und Nachhaltigkeit - [bits-und-baeume.org](https://bits-und-baeume.org/)
+
+Weitere Events: 
+* Terminkalender von GovData: https://www.govdata.de/termine
+* Terminkalender vom Daten-Team der Europäischen Union: https://data.europa.eu/de/news-events/events
