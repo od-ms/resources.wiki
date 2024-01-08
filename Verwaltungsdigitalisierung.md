@@ -1,6 +1,7 @@
 # Lesenwswert
 
 * https://vitako.de/archive/10111 - VITAKO Positionspapier "Registermodernisierung" (2023/01)
+* https://www.bim-ruhr.net/ - Building Information Management - Leitfaden und weitere Vorlagen-Dokumente von BIM Ruhr (2023)
 
 ## Thema Open Source
 
