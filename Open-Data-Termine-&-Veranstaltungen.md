@@ -4,7 +4,8 @@
 
 | Monat  | Termin  | Beschreibung | Webseite  |
 |---|---|---|---|
-| März | **Open Data Day**  | Der Internationale Open Data Das ist natürlich ein Pflichttermin  |  [opendataday.org](https://opendataday.org/)  |
+| Februar | **Safer Internet Day**  | Internationaler Tag zum selbstbestimmten Umgang mit digitalen Medien |  [saferinternetday.org](https://www.saferinternetday.org)  |
+| März | **Open Data Day**  | Der Internationale Open Data Day ist natürlich ein Pflichttermin  |  [opendataday.org](https://opendataday.org/)  |
 |  Mai | **Open Government Week**  | Dezentral organisierte Themenwoche  | [open-government-deutschland.de](https://www.open-government-deutschland.de/)  |
 | Juni | **Digitaltag** | jährlich stattfindend, Motto "Digitalisierung gemeinsam gestalten" |  [digitaltag.eu](https://digitaltag.eu/) |
 | September | **Woche des bürgerschaftlichen Engagements**  | "Vielfalt und Bedeutung von Engagement sichtbar machen und würdigen"  | [www.engagement-macht-stark.de](https://www.engagement-macht-stark.de/) | 
