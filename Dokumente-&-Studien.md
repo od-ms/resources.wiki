@@ -48,3 +48,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Muster-Dienstanweisung
 
 * 10/2019 **Betriebsanweisung / Geschäftsanweisung / Dienstanweisung zu Open Data am Beispiel Wuppertal** - https://www.offenedaten-wuppertal.de/sites/default/files/Dienstanweisung_OpenData_0.pdf bzw. https://www.oliverrack.eu/dienstanweisung
+
+## Zusammenarbeit mit Startups
+
+* 2021 - IT-Planungsrat - Mehr Zusammenarbeit mit externen Innovator*innen/ Startups wagen - https://www.it-planungsrat.de/fileadmin/beschluesse/2021/Beschluss2021-51_AG_Externe_Innovatoren_AL1_Abschlussbericht.pdf
