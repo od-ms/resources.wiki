@@ -58,9 +58,10 @@ Unsere "Must-have"-Anforderungen:
     Metabase
     EDA - Web application for data analysis and visualization. (https://github.com/jortilles/EDA
 
-Mehr Python:
-    Streamlit - Scheint ähnlich wie R/Shiny zu sein, sehr gut geeignet für rapid Prototyping, aber weniger für produktive Anwendungen
-    Plotly Dash - Gute Lösung für Dashboards in Python? Lese mehr hier: https://databasecamp.de/python/streamlit
+    Mehr Python:
+
+        Streamlit - Scheint ähnlich wie R/Shiny zu sein, sehr gut geeignet für rapid Prototyping, aber weniger für produktive Anwendungen
+        Plotly Dash - Gute Lösung für Dashboards in Python? Lese mehr hier: https://databasecamp.de/python/streamlit
 
 Ebenfalls berücksichtigenswert:
 
