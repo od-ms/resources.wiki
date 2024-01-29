@@ -13,13 +13,19 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 
 ## Weiterbildungsangebote / Mitarbeiterfortbildung
 
-### Datenkompetenz
+### Kostenlose Online-Kurse 
+
+**Datenkompetenz**
 * https://toolboxdatenkompetenz.de/ - Toolbox Datenkompetenz
 * https://egov-campus.org/ - EGov-Campus - Einige interessannte Kurse, z.B. "Open Data Literacy", "Informationsmanagement im öffentlichen Sektor", "ERP-Systeme in der öffentlichen Verwaltung", "Gestaltung der digitalen Transformation in der öffentlichen Verwaltung am Beispiel des OZG". Außerdem gibt es immer wieder spannende Vorträge zu Digitalisierungsthemen in der [Online-Ringvorlesung](https://egov-campus.org/ringvorlesung)
 
-### Open Data 
+**Open Data**
 * https://data.europa.eu/de/academy - Englischsprachiges E-learning Angebot der EU zum Thema "Open Data" und weiteren Datenthemen 
 * https://opendata.okfn.de/books/open-data-grundlagen/page/leitfaden-und-einfuhrende-handreichungen - Open Data Starthilfe der Open Knowledge Foundation aus dem [Open Data Knowledge Hub](https://opendata.okfn.de/)
 
-### Künstliche Intelligenz
+**Künstliche Intelligenz**
 * https://ki-campus.org - Die Lernplattform für Künstliche Intelligenz - KI zum Hören, Sehen und Mitmachen - Online-Kurse, Videos, Podcasts, Textbeiträge
+
+### Kommerzielle Angebote
+* https://www.blinkist.com - 15-Minütige Zusammenfassungen von Sachbüchern zum Hören
+* https://www.udemy.com - Tausende Online-Kurse zu Preisen von 10-80€
