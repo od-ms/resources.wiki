@@ -5,6 +5,7 @@
 | Monat  | Termin  | Beschreibung | Webseite  |
 |---|---|---|---|
 | Februar | **Safer Internet Day**  | Internationaler Tag zum selbstbestimmten Umgang mit digitalen Medien |  [saferinternetday.org](https://www.saferinternetday.org)  |
+| Februar | **Love Data Week** | Internationale Aktionswoche rund um Forschungsdaten | [forschungsdaten.info](https://forschungsdaten.info/fdm-im-deutschsprachigen-raum/love-data-week) |
 | März | **Open Data Day**  | Der Internationale Open Data Day ist natürlich ein Pflichttermin  |  [opendataday.org](https://opendataday.org/)  |
 |  Mai | **Open Government Week**  | Dezentral organisierte Themenwoche  | [open-government-deutschland.de](https://www.open-government-deutschland.de/)  |
 | Juni | **Digitaltag** | jährlich stattfindend, Motto "Digitalisierung gemeinsam gestalten" |  [digitaltag.eu](https://digitaltag.eu/) |
