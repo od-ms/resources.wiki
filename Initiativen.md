@@ -27,5 +27,6 @@ https://dashboard.ozg-umsetzung.de/
 | ----------- | ----------- | ----------- | ----------- | 
 | SDG-Portal| https://sdg-portal.de | Bertelsmann Stiftung | Bundesnetzagentur, Statistische Ämter der Bundes und der Länder, etc |
 | Klimadashboard.org | https://klimadashboard.de | Verein aus österreich | Nur landesweite Daten |
-| Wattbewerb | https://wattbewerb.de | Ehrenamtlicher Verein |  Nutzt Daten des Marktstammdatenregister |
+| Wattbewerb | https://wattbewerb.de | Ehrenamtlicher Verein | Nutzt Daten des Marktstammdatenregister |
+| Zukunftsbarometer Regensburg | https://zukunft.regensburg.de | Stadt Regensburg | Unfassbar viele Zahlen |
 
