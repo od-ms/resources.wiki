@@ -27,7 +27,15 @@ Die Datensätze werden in 6 Kategorien eingeteilt:
 * Unternehmen und Eigentümerschaft von Unternehmen 
 * Mobilität 
 
-Meinung: *Das Thema ‚High Value Datasets‘ [wird im **Open Data Fachforum** des BVA 01/2024 behandelt werden](https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html), mit Beteiligung des für diesen Rechtsakt federführende Bundesministerium für Wirtschaft und Klimaschutz (BMWK). So lange sollte man als Kommune abwarten. Viele der Hochwertigen Datensätze können durch Land und Bund bereitgestellt werden. Und auch die Daten, die von den Kommunen kommen müssen, ssollten zentral und in einheitlichen Formaten bereitgestellt werden, da sonst die Nachnutzung nicht oder nur sehr schwer möglich ist. Als einzelne Kommune tätig zu werden, bevor zu diesem Thema eine zentrale technische Vorgabe von Land und/oder Bund erfolgt ist, birgt daher große Gefahren von Fehlinvestitionen. Es benötigt Informationen zur zu nutzenden Infrastruktur und zu anzuwendenden technischen Standards.*  
+Meinung aus kommunaler Sicht: *Für das Thema ‚High Value Datasets‘ müssen zentral inhaltliche und technische Vorgaben auf Bundesebene gemacht werden, z.B. [vom Kompetenzzentrum Open Data des BVA](https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html), mit Beteiligung des für diesen Rechtsakt federführende Bundesministerium für Wirtschaft und Klimaschutz (BMWK). Viele der Hochwertigen Datensätze können durch Land und Bund bereitgestellt werden. Als einzelne Kommune tätig zu werden, bevor zu diesem Thema eine zentrale technische Vorgabe von Land und/oder Bund erfolgt ist, birgt große Gefahren von Fehlinvestitionen. Es benötigt Informationen zur zu nutzenden Infrastruktur und zu anzuwendenden technischen Standards. Auch müssen Daten, die von Kommunen kommen, in einheitlichen Datenformaten sowie -standards bereitgestellt werden, da sonst eine Nachnutzung nicht oder nur sehr schwer möglich ist, was ja zentrales Ziel von HVD ist.*  
+
+* Update 20.03.2024: 
+  * Zur Kennzeichnung der Hochwertigen Datensätze (HVD) in den Metadaten der GDI-DE gibt es eine [Information](https://www.gdi.nrw/kennzeichnung-hochwertiger-datensaetze-hvd-den-metadaten) der [GDI-NW (Nordrhein Westfalen)](https://www.gdi.nrw/)
+
+
+## Weiterführende Links
+* FAQ zu HVD von Govdata: https://www.govdata.de/web/guest/hochwertige-datensaetze
+* FAQ-Bereich von GDI-DE mit umfangreichen Informationen zum Thema "Hochwertige Datensätze": https://wiki.gdi-de.org/pages/viewpage.action?pageId=1278214162
 
 # Thema: DSGVO 
 
