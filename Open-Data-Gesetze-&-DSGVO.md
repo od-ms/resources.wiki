@@ -19,7 +19,7 @@ Die [Durchführungsverordnung der EU zur Richtlinie (EU) 2019/1024](https://eur-
  
 > Als hochwertig werden Datensätze angesehen, die "einem besonderen Potenzial für die Erzielung sozioökonomischer Vorteile in Verbindung mit harmonisierten Bedingungen für die Weiterverwendung" haben. Die Daten sollen in maschinenlesbaren Formaten über Anwendungsprogrammierschnittstellen (APIs) und Massen-Downloads bereitgestellt werden.
 
-Die Datensätze werden in 6 Kategorien eingeteilt:
+Die Datensätze werden in 6 Kategorien eingeteilt: ([Linked Data Urls der Kategorien](http://publications.europa.eu/resource/authority/bna/asd487ae75))
 * Georaum 
 * Erdbeobachtung und Umwelt 
 * Meteorologie 
@@ -27,14 +27,22 @@ Die Datensätze werden in 6 Kategorien eingeteilt:
 * Unternehmen und Eigentümerschaft von Unternehmen 
 * Mobilität 
 
-Meinung aus kommunaler Sicht: *Für das Thema ‚High Value Datasets‘ müssen zentral inhaltliche und technische Vorgaben auf Bundesebene gemacht werden, z.B. [vom Kompetenzzentrum Open Data des BVA](https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html), mit Beteiligung des für diesen Rechtsakt federführende Bundesministerium für Wirtschaft und Klimaschutz (BMWK). Viele der Hochwertigen Datensätze können durch Land und Bund bereitgestellt werden. Als einzelne Kommune tätig zu werden, bevor zu diesem Thema eine zentrale technische Vorgabe von Land und/oder Bund erfolgt ist, birgt große Gefahren von Fehlinvestitionen. Es benötigt Informationen zur zu nutzenden Infrastruktur und zu anzuwendenden technischen Standards. Auch müssen Daten, die von Kommunen kommen, in einheitlichen Datenformaten sowie -standards bereitgestellt werden, da sonst eine Nachnutzung nicht oder nur sehr schwer möglich ist, was ja zentrales Ziel von HVD ist.*  
+Meinung aus kommunaler Sicht: *Für das Thema ‚High Value Datasets‘ müssen zentral inhaltliche Vorgaben auf Bundesebene gemacht werden, z.B. [vom Kompetenzzentrum Open Data des BVA](https://www.bva.bund.de/DE/Services/Behoerden/Beratung/Beratungszentrum/OpenData/opendata_node.html), mit Beteiligung des für diesen Rechtsakt federführende Bundesministerium für Wirtschaft und Klimaschutz (BMWK). Daten, die von Kommunen kommen, müssen in einheitlichen Datenformaten sowie -standards bereitgestellt werden, da sonst eine Nachnutzung nicht oder nur sehr schwer möglich ist, was ja zentrales Ziel von HVD ist. Eine Vorgabe des Metadatenstandards reicht dafür nicht aus, es benötigt fachliche, inhaltliche Standards.*  
 
-* Update 20.03.2024: 
-  * Zur Kennzeichnung der Hochwertigen Datensätze (HVD) in den Metadaten der GDI-DE gibt es eine [Information](https://www.gdi.nrw/kennzeichnung-hochwertiger-datensaetze-hvd-den-metadaten) der [GDI-NW (Nordrhein Westfalen)](https://www.gdi.nrw/)
-
+## Offizielle Infos in NRW 
+* 20.03.2024 - Zur Kennzeichnung der Hochwertigen Datensätze (HVD) in den Metadaten der GDI-DE gibt es eine [Information](https://www.gdi.nrw/kennzeichnung-hochwertiger-datensaetze-hvd-den-metadaten) der [GDI-NW (Nordrhein Westfalen)](https://www.gdi.nrw/)
+* 08.05.2024 - Zur Kennzeichnung von HVD über das Open-Data-Portal Open.NRW und die geharvesteten untergeordneten Open Data Portale gab es ein E-Mail vom 6.5. mit folgenden Infos: 
+  * High Value Datasets sollen in ihrer Metadatenbeschreibung (DCAT-AP.de) als solche gekennzeichnet werden (vgl. Art. 3 Abs. 5 DVO-HVD). Die Kennzeichnung erfolgt gemäß Empfehlung der SEMIC im sog. "HVD-Profil". Bereiten Sie diese Angaben vor!
+  * Folgende zusätzliche Angaben sind zu machen:
+    * HVD müssen als solche gekennzeichnet werden (`dcatap:applicableLegislation`)
+    * jeweilige HVD-Kategorie muss ausgewiesen werden (`dcatap:hvdCategory`) 
+    * die Metadaten der hochwertigen Datensätze müssen die für die jeweilige Kategorie angegebenen Eigenschaften umfassen (gemäß Anhang zur DVO-HVD)
+  * Beispiel für einen korrekt ausgezeichneten Datensatz ("Bienenpopulation"): https://www.govdata.de/hochwertige-datensaetze#hvd_faq_q19_5
+  * Details nachlesen im SEMIC HVD-Profil: https://joinup.ec.europa.eu/collection/semic-support-centre/solution/dcat-ap-hvd
 
 ## Weiterführende Links
-* FAQ zu HVD von Govdata: https://www.govdata.de/web/guest/hochwertige-datensaetze
+* **govdata.de Infoseite** mit FAQ zu HVD, und Infos wie die Daten in DCAT-AP zu kennzeichnen sind (mit Beispieldatensatz "Bienen"): https://www.govdata.de/hochwertige-datensaetze
+* **govdata.de Blog** mit Infos was die Kategorien genau bedeuten und welche Datensätze damit auszuzeichnen sind: https://www.govdata.de/neues/-/blogs/hochwertige-datensatze 
 * FAQ-Bereich von GDI-DE mit umfangreichen Informationen zum Thema "Hochwertige Datensätze": https://wiki.gdi-de.org/pages/viewpage.action?pageId=1278214162
 
 # Thema: DSGVO 
