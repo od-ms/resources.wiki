@@ -36,6 +36,7 @@ Darin steht als Vision:
 sichergestellt, dass sämtliche nicht schutzwürdigen Daten in einer OpenData-Plattform
 veröffentlicht werden, deren Daten automatisiert von den OpenData-Plattformen der
 Landesverwaltung (Open.NRW), des Bundes und der EU genutzt werden können.
+* (Anmerkung: Zu "Open Source" steht in der Strategie nichts)
 
 # Open Source
 
