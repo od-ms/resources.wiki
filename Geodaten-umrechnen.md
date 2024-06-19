@@ -14,6 +14,8 @@ transformer = Transformer.from_crs("EPSG:32632", "EPSG:4326")
 print( transformer.transform(405473.403,5750441.498) )
 ```
 
+Beispiel-Python-Skript in dem die Konvertierung zum Einsatz kommt: https://github.com/od-ms/converter-scripts/blob/master/tischtennisplatten/combine_datasets.py
+
 Mehr Infos findet man unter diesen Links: 
 * https://opendata.duesseldorf.de/blog/wgs-utm-etrs-ein-paar-informationen-zu-geobasisdaten-und-georeferenzsystemen
 * https://www.koordinaten-umrechner.de
