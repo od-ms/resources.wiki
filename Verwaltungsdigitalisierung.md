@@ -11,6 +11,7 @@
 **Weitere Open Source Links**
 
 * https://ak-oss.gi.de/ - Arbeitskreis Open Source Software (AK OSS) der Gesellschaft für Informatik
+* https://www.osadl.org/ - Open Source Automation Development Lab (OSADL) - fördert & koordiniert die Entwicklung von Open-Source-Software für Maschinen- & Anlagenbau und Automatisierungsindustrie & entwickelt gute Handreichungen und Standards
 
 ## Warum ist Excel nicht zur Datenspeicherung geeignet?
 
