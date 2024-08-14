@@ -19,7 +19,8 @@ Daten- und Digitalkompetenz
 
 Universität
 * [ERCIS](https://www.ercis.org/) - European Research Center for Information Systems am Institut für Wirtschaftsinformatik der Universität Münster
-* [ifgi](https://www.uni-muenster.de/Geoinformatics/) Institut für Geoinformatik der Universität Münster
+* [ifgi](https://www.uni-muenster.de/Geoinformatics/) - Institut für Geoinformatik der Universität Münster
+* [MIAMI](https://miami.uni-muenster.de/) - Open Access Publikationsserver der Uni Münster - Läuft auf der Software [VuFind](https://vufind.org/) - Eine [API existiert](https://miami.uni-muenster.de/api) theoretisch, Nutzung erfordert Zugangsdaten - API verwendet selbe URL-Syntax wie das Frontend
 
 Startup
 * [Digital Hub Accelerator](https://www.digitalhub.ms/accelerator) - Startup Betreuung vom DigiHub Münsterland 
