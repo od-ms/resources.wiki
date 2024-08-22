@@ -322,3 +322,13 @@ WHERE
 # remove or change limit for more results
 LIMIT 100
 ```
+
+```sparql
+# Hole alle Element vom Typ Ratsinformationssystem
+SELECT ?item ?itemLabel
+WHERE
+{
+  ?item wdt:P31 wd:Q2132880. 
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". } 
+}
+```
