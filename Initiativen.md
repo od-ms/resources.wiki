@@ -20,7 +20,6 @@ Daten- und Digitalkompetenz
 Universität
 * [ERCIS](https://www.ercis.org/) - European Research Center for Information Systems am Institut für Wirtschaftsinformatik der Universität Münster
 * [ifgi](https://www.uni-muenster.de/Geoinformatics/) - Institut für Geoinformatik der Universität Münster
-* [MIAMI](https://miami.uni-muenster.de/) - Open Access Publikationsserver der Uni Münster - Läuft auf der Software [VuFind](https://vufind.org/) - Eine [API existiert](https://miami.uni-muenster.de/api) theoretisch, Nutzung erfordert Zugangsdaten - API verwendet selbe URL-Syntax wie das Frontend
 
 Startup
 * [Digital Hub Accelerator](https://www.digitalhub.ms/accelerator) - Startup Betreuung vom DigiHub Münsterland 
@@ -30,6 +29,11 @@ Startup
 
 Weitere Organisationen
 * [Freiwilligenagentur](https://www.freiwilligenagentur-muenster.de/)
+
+## Forschungsergebnisse der Uni Münster
+* [MIAMI](https://miami.uni-muenster.de/) - Open Access Publikationsserver der Uni Münster - Läuft auf der Software [VuFind](https://vufind.org/) - Eine [API existiert](https://miami.uni-muenster.de/api) theoretisch, Nutzung erfordert Zugangsdaten - API verwendet selbe URL-Syntax wie das Frontend
+* ERCIS Master Theses: https://doi.org/10.17879/86928653283 (Masterarbeiten sollen zukünftig hier veröffentlicht werden. Stand 08/2024 ist es noch leer) 
+* Titel der betreuten Arbeiten findet man jeweils auf den Institutsseiten, dann -> Personen -> dann Betreuer/in anklicken -> Dann unten "Abschlussarbeitsbetreuung". Beispiel: https://www.wi.uni-muenster.de/de/institut/dasc/personen/jens-lechtenboerger-1/abschlussarbeiten
 
 # Initiativen auf Bundesebene
 
