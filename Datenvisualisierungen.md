@@ -71,3 +71,11 @@ Ebenfalls berücksichtigenswert:
     CKAN bekommt bald ein Visualisierungsmodul mit Plotly
     https://www.piveau.de/
     modul-f low code 
+
+## Open Source Datenbanktools
+Spreadsheets / No Code / Visualizations
+ * Baserow - https://baserow.io/ - 1965 stars (Gitlab) - "Die" open-core Alternative zu Airtable - Die Open Source Version hat wohl etwas wenig features. 
+ * NocoDb - https://nocodb.com/ - 45.9k stars
+ * API Table - 12.9k stars - https://github.com/apitable/apitable - Heißt jetzt AItable - Riskant weil scheint etwas wenige contributors zu haben
+ * Grist - https://www.getgrist.com/ - open-core - 6.9k stars- Self Hosted Open Source Google Docs auf Dope
+ * Appflowy - https://www.appflowy.io/ -  53.5k stars - Alternative zu Notion, mit diversen Apps für alle Mobil- und Desktop Systeme
