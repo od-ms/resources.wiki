@@ -58,6 +58,7 @@ https://dashboard.ozg-umsetzung.de/
 * CorrelAid - "Data Science for Good." - https://correlaid.org/
 * CORRECTIV – Recherchen für die Gesellschaft - Gemeinnützige & unabhängige Redaktion - https://correctiv.org
 * Open Knowledge Foundation - "Open Data Knowledge Hub" - https://opendata.okfn.de
+* OpenDataRanking - Super aktuelle Übersicht über die Regelungen der Bundesländer - https://opendataranking.de/
 
 ## Im Klima-Umfeld
 
