@@ -1,3 +1,7 @@
+* Gute Dokumentation der OSM Overpass Turbo Abfragesprache: https://wiki.openstreetmap.org/wiki/Overpass_API/Language_Guide
+* Super OSM Nutzungsbeispiele: https://wiki.openstreetmap.org/wiki/DE:OpenStreetMap_benutzen
+* OpenStreetBrowser: https://www.openstreetbrowser.org
+
 # OpenStreetMap Abfragen Beispiele
 
    Quelle: Harald Schwarz @ 
