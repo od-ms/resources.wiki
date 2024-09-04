@@ -54,3 +54,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Zusammenarbeit mit Startups
 
 * 2021 - IT-Planungsrat - Mehr Zusammenarbeit mit externen Innovator*innen/ Startups wagen - https://www.it-planungsrat.de/fileadmin/beschluesse/2021/Beschluss2021-51_AG_Externe_Innovatoren_AL1_Abschlussbericht.pdf
+
+## Digitale Souveränität
+
+* Weizenbaum Institut Fundamentals - https://www.weizenbaum-institut.de/transfer/erklaeren-und-beraten/fundamentals/
