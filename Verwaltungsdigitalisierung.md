@@ -14,6 +14,8 @@
 
 **Weitere Open Source Links**
 
+* https://www.sovereigntechfund.de - Sovereign Tech Fund, ein Baustein, um wichtige Infrastrukturprojekte zu unterstützen
+* https://zendis.de - Zentrum für Digitale Souveränität - Soll der öffentlichen Verwaltung mit Open-Source-Software zu mehr digitaler Unabhängigkeit verhelfen
 * https://ak-oss.gi.de/ - Arbeitskreis Open Source Software (AK OSS) der Gesellschaft für Informatik
 * https://www.osadl.org/ - Open Source Automation Development Lab (OSADL) - fördert & koordiniert die Entwicklung von Open-Source-Software für Maschinen- & Anlagenbau und Automatisierungsindustrie & entwickelt gute Handreichungen und Standards
 * https://www.golem.de/news/zendis-ein-unterschaetztes-open-source-projekt-auf-expansionskurs-2408-187555.html - Hintergrundartikel zu OpenDesk und [ZenDiS | Zentrum Digitale Souveränität](https://zendis.de/) 
