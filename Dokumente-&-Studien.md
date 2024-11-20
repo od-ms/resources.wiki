@@ -56,6 +56,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Zusammenarbeit mit Startups
 
 * 2021 - IT-Planungsrat - Mehr Zusammenarbeit mit externen Innovator*innen/ Startups wagen - https://www.it-planungsrat.de/fileadmin/beschluesse/2021/Beschluss2021-51_AG_Externe_Innovatoren_AL1_Abschlussbericht.pdf
+* 2024/09 - Exploring Business Models for Public Open Data Resources (data.europa.eu) - https://data.europa.eu/sites/default/files/report/Exploring%20business%20models%20for%20public%20open%20data%20resources.pdf
 
 ## Digitale Souveränität
 
