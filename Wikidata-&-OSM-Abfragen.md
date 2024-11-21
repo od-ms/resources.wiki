@@ -7,6 +7,19 @@
    Quelle: Harald Schwarz @ 
    https://opendata.stadt-muenster.de/dataset/tempo30-zonen-im-stadtgebiet (2019-09-18)
 
+## Postleitzahlgebiete
+
+```cpp
+/* Für den aktuellen Bildschirmausschnitt */
+[bbox:{{bbox}}];
+rel[boundary=postal_code];
+out geom;
+
+/* Für die administrative Region Münster */
+area[name="Münster"][admin_level=6][boundary=administrative]->.myarea;
+rel(area.myarea)["boundary"="postal_code"];
+out geom;
+```
 
 ## Alle Tempo30-Straßen in Münster
 ```cpp
