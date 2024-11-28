@@ -12,7 +12,7 @@
 * (2022/06) https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Downloads/_dateien/linux-studie.html -  Thema: Der digital souveräne Verwaltungsarbeitsplatz - Studie "Linux-Arbeitsplatz für die öffentliche Verwaltung" aus Schleswig-Holstein
 * (2023/04) https://osb-alliance.de/pressemitteilungen/gutachten-zur-vorrangigen-beschaffung-von-open-source-software - OSBA: "Gutachten zur vorrangigen Beschaffung von Open Source Software" mit Vorschlägen zu gesetzlichen Formulierungen auf Bundesebene
 * (2024/09) https://www.smart-city-dialog.de/informieren/aktuelles/neue-studie-schluessel-zur-digitalen-souveraenitaet-wie-kommunen-open-source - Studie: Open-Source-Software in Kommunen etablieren
-
+* (2024/11) https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1 - Die Open Innovation und Open Source Strategie des Landes Schleswig-Holstein
 **Weitere Open Source Links**
 
 * https://www.sovereigntechfund.de - Sovereign Tech Fund, ein Baustein, um wichtige Infrastrukturprojekte zu unterstützen
