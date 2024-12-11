@@ -44,6 +44,10 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 
 * 03/2017 **Leitfaden für Datenschutz bei Open Data** - Ansätze und Instrumente für die verantwortungsvolle Öffnung von Verwaltungsdaten (Julia Manske und Dr. Tobias Knobloch / Stiftung NV) - https://www.stiftung-nv.de/sites/default/files/policy_brief_leitfaden_open_data_datenschutz.pdf
 
+## Künstliche Intelligenz 
+
+* 09/2024 https://vitako.de/wp-content/uploads/2024/09/2024-09-11_Generative_KI_in_Kommunalverwaltungen_Guideline_WEB.pdf - dort gibt es folgende Use-Cases: Texte erstellen, Tabellen und Übersichten aus Texten generieren, Daten strukturieren und auswerten, Erklärvideos erstellen, Recherchen durchführen, Ideen generieren
+
 ## Lizenzen
 
 * 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
