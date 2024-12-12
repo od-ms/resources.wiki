@@ -35,3 +35,20 @@ Verkehrsnetze und zugehörige Infrastruktureinrichtungen für Straßen-, Schiene
 (1) Das transeuropäische Netz umfaßt Verkehrsinfrastrukturen sowie Verkehrsmanagement-, Ortungs- und Navigationssysteme.\
 (2) Die Verkehrsinfrastruktur umfaßt Straßen-, Eisenbahn- und Binnenwasserstraßennetze, See- und Binnenhäfen, Flughäfen sowie andere Knotenpunkte.\
 (3) Die Verkehrsmanagement-, die Ortungs- und die Navigationssysteme umfassen die technischen, die DV- und die Telekommunikationseinrichtungen zur Sicherstellung eines harmonischen Betriebs des Netzes und eines effizienten Verkehrsmanagements.
+
+# Umsetzung in Münster
+
+Das DKAN Open-Data-Portal kann inzwischen HVD-Auszeichnung. Wir haben daher ein paar Datensätze testweise als HVD gekennzeichnet.
+* Liste der Datensätze (einer fehlt, anscheinend weil der keine Kategorie hat): https://opendata.stadt-muenster.de/search?query=hvd
+* Die werden zu Open.NRW geharvestet: https://open.nrw/suche?volltext=&portal=Offene_sp_Daten_sp_M_uenster&hvd_published=1
+* Und landen auch mit HVD Kennzeichnung bei Govdata: https://www.govdata.de/suche?q=m%C3%BCnster&hvd_categories=http%3A%2F%2Fdata.europa.eu%2Fbna%2Fc_ac64a52d
+
+Im Einzelnen sind das folgende Datensätze: 
+* https://opendata.stadt-muenster.de/dataset/gemarkungsgrenzen-der-stadt-m%C3%BCnster (Georaum)
+* https://opendata.stadt-muenster.de/dataset/stra%C3%9Fenliste-stra%C3%9Fenverzeichnis (Georaum)
+* https://opendata.stadt-muenster.de/dataset/flurgrenzen-aus-dem-liegenschaftskataster (Georaum)
+* https://opendata.stadt-muenster.de/dataset/verkehrsaufkommen-wichtigen-ampelkreuzungen-m%C3%BCnster (keine Kategorie)
+
+# Umsetzung in anderen Kommunen
+
+Beispiel Stadt Köln: Dort wurden viele Datensätze als HVD gekennzeichnet. Das wäre laut der Handreichung vom openbydata nicht notwendig. Aber ist vermutlich auch OK. 
