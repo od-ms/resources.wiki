@@ -1,8 +1,15 @@
 # Sind kommunale Daten veröffentlichungspflichtig?
 
+Es gibt eine sehr gute Handreichung vom "Kompetenzzentrum für das Thema Open Data in Bayern" (open.bydata) unter folgendem Link: 
+https://oc.bydata.de/sharing/handouts/hvd 
+
+Als Zusatz zur Handreichung wurde [eine Excel-Tabelle veröffentlicht, in der jede einzelne HVD Kategorie sowie die betroffenen Datensätze betrachtet werden](https://oc.bydata.de/static/openbydata_HVD_Tabelle.xlsx). Das Fazit ist: **Für alle von HVD betroffenen Datensätze gibt es Landes- oder Bundesstellen, die diese Daten aggregiert veröffentlichen können.** Kommunen melden diese Daten also bereits über entsprechende Meldewege an übergeordnete Behörden und müssen für eine HVD konforme Veröffentlichung _nicht_ selbst aktiv werden. Das wurde von open.bydata explizit für Bayern betrachtet, aber das lässt sich 1:1 für NRW und anderen Bundesländer anwenden.
+
+# Eigene Betrachtung
+
 * Relevant sind alle Datensätze aus der HVD-Verordnung, Anhang 1: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32023R0138&from=EN#d1e213-43-1
 
-## Kategorie Mobilität
+## Beispiel: Kategorie Mobilität
 Wir sollen veröffentlichen:
 
 * **Binnenschifffahrtsdatensätze** -> Haben wir nicht
