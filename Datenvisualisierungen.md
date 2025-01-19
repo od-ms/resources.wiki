@@ -52,6 +52,11 @@ Unsere "Must-have"-Anforderungen:
   * Zusammen mit der Bibliothek "Shiny" kann man gute Dashboards erstellen
   * RStudio Server ist eine gute Lösung um direkt auf dem Server zu programmieren
 
+## Alternativen
+
+* Observable Framework (Javascript)
+* https://marimo.io/ (Python)
+
 # Weitere Ideen / OSS Projekte
 
     Kibana, Grafana => vmtl. zu technisch & speziell?
@@ -68,7 +73,8 @@ Unsere "Must-have"-Anforderungen:
 
 Ebenfalls berücksichtigenswert:
 
-    CKAN bekommt bald ein Visualisierungsmodul mit Plotly
+    CKAN bekommt bald ein Vis
+ualisierungsmodul mit Plotly
     https://www.piveau.de/
     modul-f low code 
 
