@@ -47,6 +47,10 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Künstliche Intelligenz 
 
 * 09/2024 https://vitako.de/wp-content/uploads/2024/09/2024-09-11_Generative_KI_in_Kommunalverwaltungen_Guideline_WEB.pdf - dort gibt es folgende Use-Cases: Texte erstellen, Tabellen und Übersichten aus Texten generieren, Daten strukturieren und auswerten, Erklärvideos erstellen, Recherchen durchführen, Ideen generieren
+* 2024 https://opening-up-chatgpt.github.io/ - Übersicht welche Bestandteile bekannter GenAi Modelle offen sind
+* 2024 https://www.dstgb.de/themen/digitalisierung/aktuelles/ki-in-kommunen-anwendungen-potenziale-und-hindernisse/wik-kurzstudie-ki-in-kommunen.pdf - Studie vom Deutschen Städte und Gemeindebund
+* 2024 https://opensource.muenchen.de/software/mucgpt.html - MUCGPT - GenAI Lösung Open Source aus der Stadtverwaltung München - Infos: https://ki.muenchen.de
+* 2024 https://op.europa.eu/de/publication-detail/-/publication/40363d58-bdc8-11ef-91ed-01aa75ed71a1 - Veröffentlichung von der EU zu KI in Kommunen
 
 ## Lizenzen
 
