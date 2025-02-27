@@ -31,7 +31,7 @@ Unsere "Must-have"-Anforderungen:
   * Installationsanleitung: https://superset.apache.org/docs/installation/installing-superset-using-docker-compose - man muss explizit 3.0.0 angeben, um nicht eine ur-alte Version zu bekommen.
 * **Datenquellen:** 🥵 Nur Datenbanken, keine CSV oder JSON Dateien per HTTP. Man benötigt also zusätzlich ein ELT Tool wie z.B. meltano.
 * **Dashboards:**  Öffentlichen Dashboards scheinen möglich, s.u. (..aber Dokumentation nur mittelgut)
-* **Beispiel, wie andere das nutzen:** https://plattform.wattbewerb.de/ranking (auf eine Stadt klicken)
+* **Beispiel, wie andere das nutzen:** https://plattform.wattbewerb.de/ranking (auf eine Stadt klicken) - https://bonn.de/themen-entdecken/klima/dashboard/ (Interaktives Klimadashboard über die CivitasCore Plattform)
 
 ## Python + Jupyter Notebooks
 
