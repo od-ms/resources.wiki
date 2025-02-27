@@ -13,6 +13,8 @@ Unsere "Must-have"-Anforderungen:
 * Die Möglichkeit zur Einbindung externer Datenquellen (z.B. CSV-Dateien per https)
 * Öffentlich zugreifbare Dashboards erstellen können, die ohne Benutzeranmeldung abrufbar sind
 
+# Interaktive Browser-Anwendungen
+
 ## Redash
 * **Installation:** Sehr einfach (Vorgefertigtes Script mit Docker Compose)
   * Installationsanleitung: https://computingforgeeks.com/install-redash-data-visualization-dashboard-on-ubuntu/?expand_article=1 - Achtung das Skript hat bei mir eine alte Version (8.xx) installiert, ggf. muss man noch die Docker-compose Datei anpassen!
@@ -33,6 +35,8 @@ Unsere "Must-have"-Anforderungen:
 * **Dashboards:**  Öffentlichen Dashboards scheinen möglich, s.u. (..aber Dokumentation nur mittelgut)
 * **Beispiel, wie andere das nutzen:** https://plattform.wattbewerb.de/ranking (auf eine Stadt klicken) - https://bonn.de/themen-entdecken/klima/dashboard/ (Interaktives Klimadashboard über die CivitasCore Plattform)
 
+# Programmierungs-basierte Tools
+
 ## Python + Jupyter Notebooks
 
 * Für Jupyter Notebooks ist Python-Programmierung notwendig
@@ -52,9 +56,17 @@ Unsere "Must-have"-Anforderungen:
   * Zusammen mit der Bibliothek "Shiny" kann man gute Dashboards erstellen
   * RStudio Server ist eine gute Lösung um direkt auf dem Server zu programmieren
 
+## Observable Framework (Javascript)
+
+* Programmierung als Markdown-Dateien mit eingebettetem Javascript
+* **Features:**
+  * Interaktive Funktionalitäten einfach nutzbar durch Observable Framework "Reactivity"
+  * Das gesamte Javascript-Universum ist nutzbar, z.B. D3.js, DuckDB WASM, Leaflet, ..
+  * Notebooks sind einfach als statische Webseiten deploybar
+* Beispiel: https://digifarm-ms.github.io/datenradar/
+
 ## Alternativen
 
-* Observable Framework (Javascript)
 * https://marimo.io/ (Python)
 
 # Weitere Ideen / OSS Projekte
