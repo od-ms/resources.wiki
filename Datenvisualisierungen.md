@@ -85,10 +85,10 @@ Unsere "Must-have"-Anforderungen:
 
 Ebenfalls berücksichtigenswert:
 
-    CKAN bekommt bald ein Vis
-ualisierungsmodul mit Plotly
+    CKAN bekommt bald ein Visualisierungsmodul mit Plotly
     https://www.piveau.de/
     modul-f low code 
+    appsmith low code
 
 ## Open Source Datenbanktools
 Spreadsheets / No Code / Visualizations
