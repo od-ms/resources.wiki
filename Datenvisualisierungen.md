@@ -5,7 +5,7 @@ Online-Kurs "Datenvisualisiserung Tutorial" vom ODIS Berlin: https://odis-berlin
 
 Die folgende Auswertung berücksichtigt die Anforderungen, die sich für die Visualisierung von Open-Data-Datensätzen des DKAN-Datenportals ergeben.
 
-Es gibt einige Features, die solche Systeme haben können, die für die Betrachtung irrelevant sind:
+Es gibt einige Features, die solche Systeme haben können, die für diese Betrachtung *nicht* berücksichtigt wurden:
 * Anbindung an Unternehmens-Benutzermanagement (LDAP, ..)
 * Auswertungen erstellen mit "LOW-Code" (keine SQL-Eingabe notwendig)
 
