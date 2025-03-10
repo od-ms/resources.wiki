@@ -29,3 +29,4 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 ### Kommerzielle Angebote
 * https://www.blinkist.com - 15-Minütige Zusammenfassungen von Sachbüchern zum Hören
 * https://www.udemy.com - Tausende Online-Kurse zu Preisen von 10-80€
+* https://www.smart-city-dialog.de/wissen/smart-city-akademie - Qualifizierungsprogramm „Smart City Managerin / Manager“ ist ein virtuelles, kostenfreies Weiterbildungsangebot für Mitarbeitende in Kommunen
