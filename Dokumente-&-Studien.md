@@ -26,6 +26,10 @@
 
 * 11/2020 - **Open Data Handbuch der DZT** - Knowledge Graphs werden erklärt, Unterschied Relationalen Datenbanken und Graph Datenbanken, Wichtigkeit von Datenarchitektur und strukturierte Daten - https://open-data-germany.org/handbuch-open-data
 
+## Urbane Datenplattform (UDP)
+
+* 2025 https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03187/BSI-TR-03187.html - BSI TR-03187 Sicherheitsanforderungen an Urbane Datenplattformen
+* 2025 https://www.civitasconnect.digital/civitas-core/ - Civitas Core
 
 ## Geodaten
 
