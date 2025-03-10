@@ -15,6 +15,9 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 
 ### Kostenlose Online-Kurse 
 
+**Smart City**
+* https://www.smart-city-dialog.de/wissen/smart-city-akademie - Qualifizierungsprogramm „Smart City Managerin / Manager“ ist ein virtuelles, kostenfreies Weiterbildungsangebot für Mitarbeitende in Kommunen
+
 **Datenkompetenz**
 * https://toolboxdatenkompetenz.de/ - Toolbox Datenkompetenz
 * https://egov-campus.org/ - EGov-Campus - Einige interessannte Kurse, z.B. "Open Data Literacy", "Informationsmanagement im öffentlichen Sektor", "ERP-Systeme in der öffentlichen Verwaltung", "Gestaltung der digitalen Transformation in der öffentlichen Verwaltung am Beispiel des OZG". Außerdem gibt es immer wieder spannende Vorträge zu Digitalisierungsthemen in der [Online-Ringvorlesung](https://egov-campus.org/ringvorlesung)
@@ -29,4 +32,4 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 ### Kommerzielle Angebote
 * https://www.blinkist.com - 15-Minütige Zusammenfassungen von Sachbüchern zum Hören
 * https://www.udemy.com - Tausende Online-Kurse zu Preisen von 10-80€
-* https://www.smart-city-dialog.de/wissen/smart-city-akademie - Qualifizierungsprogramm „Smart City Managerin / Manager“ ist ein virtuelles, kostenfreies Weiterbildungsangebot für Mitarbeitende in Kommunen
+
