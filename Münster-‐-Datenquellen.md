@@ -25,4 +25,5 @@ Die Statistikdienststelle veröffentlicht "Bevölkerungsbewegungen" in der Reihe
 | -------- | ------- | ------- |
 | Pendler | https://pendleratlas.statistikportal.de/ | https://www.regionalstatistik.de/genesis/online/statistic/19321 |
 | Luftqualität | [Umweltbundesamt](https://www.umweltbundesamt.de/daten/luft/luftdaten/luftqualitaet/eJzrWJSSuMrIwMhE18BM18hsUUnmQstFeamLDA0WFZcsMTQ0MVic4lYEV2FouTglJB9ZQ24V96Lc5KbFOYklpx08_8jO5Qw6uTgnL_20g9yMCwwMDIwAuf8jHQ)  | [Umweltbundesamt API](https://www.umweltbundesamt.de/api/air_data/v3/airquality/csv?date_from=2024-07-31&time_from=24&date_to=2024-08-08&time_to=24&station=1140&lang=de) (Stations-IDS: 1140, 1303)|
-
+| Bruttoinlandsprodukt | -- | [Statistikportal](https://www.statistikportal.de/de/vgrdl/ergebnisse-kreisebene/bruttoinlandsprodukt-bruttowertschoepfung-kreise) oder [Jahres-Statistik Münster (PDF)](https://www.stadt-muenster.de/statistik-stadtforschung/zahlen-daten-fakten) |
+| Sozialversicherungspflichtige Beschäftigte am Arbeitsort | -- | [Jahres-Statistik Münster (PDF)](https://www.stadt-muenster.de/statistik-stadtforschung/zahlen-daten-fakten) |
