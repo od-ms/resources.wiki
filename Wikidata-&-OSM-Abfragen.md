@@ -4,8 +4,13 @@
 
 # OpenStreetMap Abfragen Beispiele
 
-   Quelle: Harald Schwarz @ 
-   https://opendata.stadt-muenster.de/dataset/tempo30-zonen-im-stadtgebiet (2019-09-18)
+Quelle der meisten Abfragen: Harald Schwarz @ 
+https://opendata.stadt-muenster.de/dataset/tempo30-zonen-im-stadtgebiet (2019-09-18)
+
+**Overpass Query Language Dokumentation**
+* Overpass_QL Dokumentation: https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL
+* Tutorial mit einer praktischen Einführung: https://osm-queries.ldodds.com/tutorial/
+
 
 ## Postleitzahlgebiete
 
@@ -20,6 +25,33 @@ area[name="Münster"][admin_level=6][boundary=administrative]->.myarea;
 rel(area.myarea)["boundary"="postal_code"];
 out geom;
 ```
+
+## Parkmöglichkeiten
+```cpp
+/*
+Teil 1: 
+Straßenparken wird anscheinend durch Tags wie folgend angegeben 
+   parking:left = no
+   parking:right = street_side
+   parking:right:orientation = perpendicular
+Diese Tags mit Doppelpunkten kann man über Tag regex matching [~"..."] rausfinden.
+
+Teil 2:
+Parkplätze kann man mit amenity=parking abfragen. 
+
+TODO: Bug in der Query: "parking.*:no" wird als Parken erkannt.
+*/
+
+[out:json][timeout:25];
+(
+ way[ "highway" ]
+    [ ~"^parking"~"." ]({{bbox}});
+  
+ nwr["amenity"="parking"]({{bbox}}); 
+);
+out geom;
+```
+
 
 ## Alle Tempo30-Straßen in Münster
 ```cpp
