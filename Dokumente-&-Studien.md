@@ -51,7 +51,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Smart City
 * "Smart-City-Apps – Möglichkeiten und Lösungen - Ein Marktüberblick für Kommunen" (2024) - Sehr gute übersicht über Open-Source- und Proprietäre Smart City App Lösungen, und viele Hintergrundinfos: https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2025/smart-city-apps.html
 
-## Thema Open Source
+## Open Source
 
 * (2022/06) https://www.schleswig-holstein.de/DE/landesregierung/themen/digitalisierung/linux-plus1/Downloads/_dateien/linux-studie.html -  Thema: Der digital souveräne Verwaltungsarbeitsplatz - Studie "Linux-Arbeitsplatz für die öffentliche Verwaltung" aus Schleswig-Holstein
 * (2023/04) https://osb-alliance.de/pressemitteilungen/gutachten-zur-vorrangigen-beschaffung-von-open-source-software - OSBA: "Gutachten zur vorrangigen Beschaffung von Open Source Software" mit Vorschlägen zu gesetzlichen Formulierungen auf Bundesebene
@@ -92,3 +92,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 ## Digitale Souveränität
 
 * Weizenbaum Institut Fundamentals - https://www.weizenbaum-institut.de/transfer/erklaeren-und-beraten/fundamentals/
+
+## Building Information Management
+
+* https://www.bim-ruhr.net/ - Building Information Management - Leitfaden und weitere Vorlagen-Dokumente von BIM Ruhr (2023)
