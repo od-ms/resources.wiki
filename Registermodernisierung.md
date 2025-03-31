@@ -3,6 +3,7 @@
 Was ist das? Und wie ist der aktuelle Stand? 
 
 Links
+* VITAKO Positionspapier "Registermodernisierung" (2023/01): https://vitako.de/archive/10111 
 * Super eGovernment-Podcast Beitrag zu den Hintergründen (10/2024):  https://www.youtube.com/watch?v=0D7PB2MBfV0
 * Infoseite mit einer guten Einführung zum Thema: https://www.digitale-verwaltung.de/Webs/DV/DE/registermodernisierung/registermodernisierung-node.html
 * Auch die KGSt hat eine Seite zur Registermodernisierung, mit vertiefenden Links in der rechten Spalte: https://www.kgst.de/registermodernisierung
