@@ -68,6 +68,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 
 ## Künstliche Intelligenz 
 
+* 2025 https://ki-campus.org - KI-Campus - Die Lernplattform für Künstliche Intelligenz - Kostenlose Online-Kursen, Videos, Podcasts und Tools - KI zum Hören, Sehen und Mitmachen - Betreiber der Website: Stifterverband für die Deutsche Wissenschaft e.V.
 * 2025 https://ki-campus.org/courses/EUAIAct - KI-Campus Kurs "EU AI Act Essentials" mit Einführung zum AI Act (8h) 
 * 09/2024 https://vitako.de/wp-content/uploads/2024/09/2024-09-11_Generative_KI_in_Kommunalverwaltungen_Guideline_WEB.pdf - dort gibt es folgende Use-Cases: Texte erstellen, Tabellen und Übersichten aus Texten generieren, Daten strukturieren und auswerten, Erklärvideos erstellen, Recherchen durchführen, Ideen generieren
 * 2024 https://opening-up-chatgpt.github.io/ - Übersicht welche Bestandteile bekannter GenAi Modelle offen sind
@@ -76,6 +77,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 * 2024 https://op.europa.eu/de/publication-detail/-/publication/40363d58-bdc8-11ef-91ed-01aa75ed71a1 - Veröffentlichung von der EU zu KI in Kommunen
 * 2025 https://negz.org/publikation/grosse-sprachmodelle-in-der-oeffentlichen-verwaltung/ - Große Sprachmodelle in der Öffentlichen Verwaltung - Vom NEGZ
 * 2025 https://maki.beki.bund.de/ - "Marktplatz der KI Möglichkeiten" vom Bundesministerium des Innern und für Heimat
+
 ## Lizenzen
 
 * 08/2021 **Offene Lizenzen für Forschungsdaten** - https://www.o-bib.de/article/view/5749 
