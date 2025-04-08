@@ -68,6 +68,7 @@ Unsere "Must-have"-Anforderungen:
 ## Alternativen
 
 * https://marimo.io/ (Python)
+* Kotlin Notebook - Wenn man in der JAVA Welt unterwegs ist und IntelliJ IDEA Ultimate hat, dann ist Kotlin Notebook wohl ein tolles DataViz Plugin. https://kotlinlang.org/docs/kotlin-notebook-overview.html
 
 # Weitere Ideen / OSS Projekte
 
