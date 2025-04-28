@@ -50,6 +50,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 
 ## Smart City
 * "Smart-City-Apps – Möglichkeiten und Lösungen - Ein Marktüberblick für Kommunen" (2024) - Sehr gute übersicht über Open-Source- und Proprietäre Smart City App Lösungen, und viele Hintergrundinfos: https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2025/smart-city-apps.html
+* "Erfolgsfaktor Community of Practice in der öffentlichen Hand" (2025) - Wie wird in der Verwaltung genetzwerkt – und was bringt das überhaupt? https://next-netz.de/netzwerken-als-motor-fur-verwaltungs-transformation/ - Generell gibt es viele gute weitere Veröffentlichungen von NExT: https://next-netz.de/veroeffentlichungen/
 
 ## Open Source
 
