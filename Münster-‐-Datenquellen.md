@@ -28,3 +28,4 @@ Die Statistikdienststelle veröffentlicht "Bevölkerungsbewegungen" in der Reihe
 | Bruttoinlandsprodukt | -- | [Statistikportal](https://www.statistikportal.de/de/vgrdl/ergebnisse-kreisebene/bruttoinlandsprodukt-bruttowertschoepfung-kreise) oder [Jahres-Statistik Münster (PDF)](https://www.stadt-muenster.de/statistik-stadtforschung/zahlen-daten-fakten) |
 | Sozialversicherungspflichtige Beschäftigte am Arbeitsort | -- | [Jahres-Statistik Münster (PDF)](https://www.stadt-muenster.de/statistik-stadtforschung/zahlen-daten-fakten) |
 | Digitaler Zwilling NRW | https://www.dz.nrw.de/ | https://www.opengeodata.nrw.de/ & https://www.geoportal.nrw/ |
+| Übernachtungen, Tourismus | | https://www.landesdatenbank.nrw.de/ldbnrw/online/statistic/45412 |
