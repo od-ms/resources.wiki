@@ -78,6 +78,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 * 2024 https://op.europa.eu/de/publication-detail/-/publication/40363d58-bdc8-11ef-91ed-01aa75ed71a1 - Veröffentlichung von der EU zu KI in Kommunen
 * 2025 https://negz.org/publikation/grosse-sprachmodelle-in-der-oeffentlichen-verwaltung/ - Große Sprachmodelle in der Öffentlichen Verwaltung - Vom NEGZ
 * 2025 https://maki.beki.bund.de/ - "Marktplatz der KI Möglichkeiten" vom Bundesministerium des Innern und für Heimat
+* 2025 https://github.com/BSI-Bund/QUAIDAL - BSI Katalog zum Training von KI Daten
 
 ## Lizenzen
 
