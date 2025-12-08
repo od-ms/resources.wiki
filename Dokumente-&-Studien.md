@@ -56,7 +56,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 Siehe eigene Seite im Menü
 
 ## Künstliche Intelligenz 
-
+*  11/2025 EU AI Act in der kommunalen Praxis - Neue FAQ der KGSt geben Orientierung     https://www.kgst.de/faq-eu-ai-act
 * 2025 https://ki-campus.org - KI-Campus - Die Lernplattform für Künstliche Intelligenz - Kostenlose Online-Kursen, Videos, Podcasts und Tools - KI zum Hören, Sehen und Mitmachen - Betreiber der Website: Stifterverband für die Deutsche Wissenschaft e.V.
 * 2025 https://ki-campus.org/courses/EUAIAct - KI-Campus Kurs "EU AI Act Essentials" mit Einführung zum AI Act (8h) 
 * 09/2024 https://vitako.de/wp-content/uploads/2024/09/2024-09-11_Generative_KI_in_Kommunalverwaltungen_Guideline_WEB.pdf - dort gibt es folgende Use-Cases: Texte erstellen, Tabellen und Übersichten aus Texten generieren, Daten strukturieren und auswerten, Erklärvideos erstellen, Recherchen durchführen, Ideen generieren
