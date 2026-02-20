@@ -3,6 +3,17 @@
 
 * Doodle ähnliches Umfragetool vom Land NRW: https://www.terminplaner.nrw/
 
+### Low Code
+Fazit: Viele sagen: Anstatttatt Low-Code-Tools zu nutzen, lasst euch das lieber nativ von der KI in einer verbreiteten Sprache (Python..) mit einem guten Framework programmieren.
+
+Empfehlungsliste
+* N8N - Sehr gutes Tool, aber man muss beachten ob man nicht evtl. die Enterprise-Lizenz benötigt, dann wird es teuer.
+* ReTool, Lowcoder, Appsmith 
+* Budibase
+* NEGZ Arbeitskreis Low Code
+* formcycle & Transconnect (Wird in Sachsen genutzt)
+* Seatable (On Premise: Kostenlos für 3 Nutzer, Cloud: Kostenlos bis zu 25 Nutzer)
+
 ## Warum ist Excel nicht zur Datenspeicherung geeignet?
 
 * Kein Zugriffsmanagement, mangelnde Zugriffssicherheit
