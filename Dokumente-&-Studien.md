@@ -8,17 +8,25 @@
   * Selbst zusammengetragene Links im Musterklauseln-Repository - https://github.com/od-ms/datennutzungsklauseln-muster/issues/18
 
 
-## Daten
+## Datengouvernance / Datensouveränität
 
 * 12/2022 - **Datensouveränität und Open Data: Praxisleitfaden** (Open.NRW/CIO NRW) - Nachschlagewerk bei rechtlichen Fachfragen rund um die Veröffentlichung von Open Data, außerdem Musterklauseln für Verträge, um Datenzugriff auch bei eigekauften IT-Dienstleistungen sicherzustellen - https://open.nrw/datensouveraenitaet-praxisleitfaden 
 
-* 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
+* 05/2025 - **Data Governance Wegweiser** - Interaktive Webseite, unterstützt mit Wissen, Methoden und praktischen Vorlagen beim Aufbau einer auf dein Vorhaben zugeschnittenen Data Governance - https://data-governance-wegweiser.super.site
+
+* 05/2023 - **Wegweiser zur Data Governance** - Das im CUT-Projekt entwickelte Leitdokument dient als Wegweiser im komplexen Thema der Datengovernance. Es definiert die Handlungsfelder und schafft ein einheitliches Verständnis der relevanten Begrifflichkeiten. Dieses Dokument ist das Ergebnis einer engen Zusammenarbeit zwischen den Städten Hamburg, Leipzig und München https://www.connectedurbantwins.de/loesungen/ein-wegweiser-zur-datengovernance/
 
 * 08/2024 - **Datameter** - Tool zur Tool zur Reifegradbestimmung kommunaler Datensouveränität https://datameter.pd-g.de
 
+## Datenstrategie
+
 * 05/2024 - **Datenstrategie Bonn** - Nicht unnötig umfangreich :) Sehr gutes, komprimiertes Dokument - https://www.bonn.de/themen-entdecken/planen-bauen/dokumente-zur-datenstrategie-urbaner-daten.php
 
+* 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
+
 * 06/2021 - **Datenstrategie der Stadt Soest** - Beispiel wie die konkrete Datenstrategie einer Kommune aussehen kann - https://www.digital-soest.de/news/95-soest-verabschiedet-eine-datenstrategie
+
+## Daten
 
 * 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
 
