@@ -64,6 +64,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 Siehe eigene Seite im Menü
 
 ## Künstliche Intelligenz 
+* 2026 Die Vorstudie untersucht Möglichkeiten der Nachnutzung und Vereinheitlichung von KI-Systemen in der öffentlichen Verwaltung (ÖFIT, IT-Planungsrat) (KIPITZ, PLAIN, LLMoin, NRW. Genius, F13, AIGude, MUCGPT) - https://www.oeffentliche-it.de/publikationen/nachnutzung-generativer-ki-systeme/
 *  11/2025 EU AI Act in der kommunalen Praxis - Neue FAQ der KGSt geben Orientierung     https://www.kgst.de/faq-eu-ai-act
 * 2025 https://ki-campus.org - KI-Campus - Die Lernplattform für Künstliche Intelligenz - Kostenlose Online-Kursen, Videos, Podcasts und Tools - KI zum Hören, Sehen und Mitmachen - Betreiber der Website: Stifterverband für die Deutsche Wissenschaft e.V.
 * 2025 https://ki-campus.org/courses/EUAIAct - KI-Campus Kurs "EU AI Act Essentials" mit Einführung zum AI Act (8h) 
