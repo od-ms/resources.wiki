@@ -45,3 +45,9 @@ Landesverwaltung (Open.NRW), des Bundes und der EU genutzt werden können.
 **Die Stadt Münster setzt Open Source Software ein, wenn der Einsatz aufgrund der gestellten Anforderungen möglich und wirtschaftlich vertretbar ist**. Eine vollständige oder auch nur sehr weitgehende Umstellung der technischen Infrastruktur auf Open Source Software ist nach derzeitigem Stand aber nicht durchführbar, da die bestehenden Anforderungen in den Bereichen Fachverfahren, Betriebssysteme und Office-Anwendungen nur zum Teil durch Open Source Software abgedeckt werden können.
 
 Quelle: https://www.stadt-muenster.de/sessionnet/sessionnetbi/to0050.php?__ktonr=186100
+
+# Weitere
+
+## Beschluss Digitale Stadt Münster – „Smart City Münster“ - zur Einrichtung eines CDO & einer Smart City Strategie
+
+https://www.stadt-muenster.de/sessionnet/sessionnetbi/vo0050.php?__kvonr=2004042853
