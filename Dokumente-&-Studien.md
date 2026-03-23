@@ -28,6 +28,8 @@
 
 ## Daten
 
+* 09/2025 - **Data Act - Infoseite zur Europäischen Datenverordnung** - Der Data Act ist neben dem [Data Governance Act](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32022R0868) eine der zentralen Säulen der [europäischen Datenstrategie](https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/europe-fit-digital-age/european-data-strategy_de) der EU-Kommission. - https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/start.html
+
 * 04/2021 - **The impact of the Covid-19 pandemic and government intervention on active mobility** (WWU Münster) - https://www.wiwi.uni-muenster.de/ivm/sites/ivm/files/documents/forschung/diskussionspapiere/workingpaper34.pdf
 
 * 02/2021 - **Hochwertige Datensätze in Deutschland** (Studie im Auftrag des Bundesministeriums für Wirtschaft und Energie BMWi) - https://www.bmwi.de/Redaktion/DE/Publikationen/Studien/studie-hochwertige-datensaetze-in-deutschland.html
