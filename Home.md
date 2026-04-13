@@ -19,6 +19,7 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 * https://www.smart-city-dialog.de/wissen/smart-city-akademie - Qualifizierungsprogramm „Smart City Managerin / Manager“ ist ein virtuelles, kostenfreies Weiterbildungsangebot für Mitarbeitende in Kommunen
 
 **Datenkompetenz**
+* https://av.tib.eu/series/1603 - RWTH Aachen Kurzvideo Serien "data.RWTH" und "data.PREP" erklären Begriffe & Konzepte rund um Daten sowie konkrete Anwendung mit Python
 * https://toolboxdatenkompetenz.de/ - Toolbox Datenkompetenz
 * https://egov-campus.org/ - EGov-Campus - Einige interessannte Kurse, z.B. "Open Data Literacy", "Informationsmanagement im öffentlichen Sektor", "ERP-Systeme in der öffentlichen Verwaltung", "Gestaltung der digitalen Transformation in der öffentlichen Verwaltung am Beispiel des OZG". Außerdem gibt es immer wieder spannende Vorträge zu Digitalisierungsthemen in der [Online-Ringvorlesung](https://egov-campus.org/ringvorlesung)
 
