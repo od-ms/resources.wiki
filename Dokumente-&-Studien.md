@@ -26,6 +26,8 @@
 
 ## Datenstrategie
 
+* 03/2026 - ODES Framework zu Open Data Zielgruppen vom ODIS Berlin - https://www.technologiestiftung-berlin.de/profil/blog/what-the-open-data-warum-datennutzung-gestaltung-braucht
+
 * 05/2024 - **Datenstrategie Bonn** - Nicht unnötig umfangreich :) Sehr gutes, komprimiertes Dokument - https://www.bonn.de/themen-entdecken/planen-bauen/dokumente-zur-datenstrategie-urbaner-daten.php
 
 * 05/2021 - **Datenstrategien für die gemeinwohlorientierte Stadtentwicklung** (Nationale Dialogplattform Smart Cities) https://www.smart-city-dialog.de/wp-content/uploads/2021/04/Datenstrategien-fuer-die-gemeinwohlorientierte-Stadtentwicklung.pdf - Leitlinien und Handlungsempfehlungen zur Entwicklung von Datenstrategien für die gemeinwohlorientierte Stadtentwicklung
