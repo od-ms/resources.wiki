@@ -14,7 +14,8 @@
 **Datenmanagement** = Operative Organisation von Daten entlang des gesamten Datenlebenszyklus.\
 **Datenlebenszyklus** = Planung, Erschließung und Erhebung, Qualitätssicherung, Pflege und Bereitstellung, Archivierung oder Löschung
 
-* 04/2026 - **Kriterien für Digitale Souveränität – aus messbar wird machbar (ZenDiS)** - https://www.move-online.de/k21-meldungen/konsultation-zur-digitalen-souveraenitaet/
+* 04/2026 - **Kriterien für Digitale Souveränität – aus messbar wird machbar (ZenDiS)** - https://www.move-online.de/k21-meldungen/konsultation-zur-digitalen-souveraenitaet/ - https://gitlab.opencode.de/zendis/kriterien-digitale-souveraenitaet
+
 * 02/2026 - **Daten wirksam nutzen - Das KGSt-Framework Datenexzellenz** - Mit dem KGSt-DX-Framework liegt ein speziell mit und für Kommunen entwickeltes Rahmenwerk vor, das beschreibt, wie das Zielbild der Datenexzellenz mit Hilfe einer ganzheitlichen Datengovernance erreicht, bzw. "wie wirkungsvolle Datengovernance innerhalb der Kommunalverwaltung ausgestaltet werden kann." - https://www.kgst.de/dokumentdetails?path=/documents/20181/15709500/02-2026_Daten-wirksam-nutzen.pdf/f478c539-6b0d-6559-3a4f-0dfd111f4cfc
 
 * 12/2022 - **Datensouveränität und Open Data: Praxisleitfaden** (Open.NRW/CIO NRW) - Nachschlagewerk bei rechtlichen Fachfragen rund um die Veröffentlichung von Open Data, außerdem Musterklauseln für Verträge, um Datenzugriff auch bei eigekauften IT-Dienstleistungen sicherzustellen - https://open.nrw/datensouveraenitaet-praxisleitfaden 
