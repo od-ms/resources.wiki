@@ -30,10 +30,6 @@ _Daten werden gemäß der geltenden Norm des internationalen Technologiestandard
 **Künstliche Intelligenz**
 * https://ki-campus.org - Die Lernplattform für Künstliche Intelligenz - KI zum Hören, Sehen und Mitmachen - Online-Kurse, Videos, Podcasts, Textbeiträge
 
-**Datenlandkarte / Dateninventur**
-* https://gitlab.opencode.de/fhh-data/reportdcat-ap.de - Standard ReportDCAT-AP.de zur Definition von Berichtsreihen, IT-Services, Dashboards, Fachkennzahlen, Datenressourcen, etc zur Erstellung von Datenlandkarten
-* https://oc.bydata.de/sharing/handouts/inventory - Toolkit von BYData zur Dateninventur mit Handreichung und Excel-Vorlage
-
 ### Kommerzielle Angebote
 * https://www.blinkist.com - 15-Minütige Zusammenfassungen von Sachbüchern zum Hören
 * https://www.udemy.com - Tausende Online-Kurse zu Preisen von 10-80€
