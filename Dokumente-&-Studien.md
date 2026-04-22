@@ -8,6 +8,11 @@
   * Selbst zusammengetragene Links im Musterklauseln-Repository - https://github.com/od-ms/datennutzungsklauseln-muster/issues/18
 
 
+## Datenlandkarte / Dateninventur
+* https://oc.bydata.de/sharing/handouts/inventory - Toolkit von BYData zur Dateninventur mit Handreichung und Excel-Vorlage
+* https://gitlab.opencode.de/fhh-data/reportdcat-ap.de - Standard ReportDCAT-AP.de zur Definition von Berichtsreihen, IT-Services, Dashboards, Fachkennzahlen, Datenressourcen, etc zur Erstellung von Datenlandkarten
+
+
 ## Datengovernance / Datensouveränität
 
 **Datengovernance** = Strategischen Ebene, legt Verantwortlichkeiten und Rahmenregelungen für den Umgang mit Daten fest.\
