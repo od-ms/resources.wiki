@@ -10,6 +10,7 @@
 
 ## Datenlandkarte / Dateninventur
 * https://oc.bydata.de/sharing/handouts/inventory - Toolkit von BYData zur Dateninventur mit Handreichung und Excel-Vorlage
+* https://odis-berlin.de/ressourcen/dateninventur_prozess/ - Dateninventur Handout vom ODIS Berlin
 * https://gitlab.opencode.de/fhh-data/reportdcat-ap.de - Standard ReportDCAT-AP.de zur Definition von Berichtsreihen, IT-Services, Dashboards, Fachkennzahlen, Datenressourcen, etc zur Erstellung von Datenlandkarten
 
 
