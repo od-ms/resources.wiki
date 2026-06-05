@@ -33,7 +33,7 @@ Zitat: "Auch in kleinen Kommunen kommen da schonmal **700 verschiedene Fachandwe
 
 # Tabellen sind nicht gleich Tabellen
 
-## Wide-Format
+## Tabellen im Wide-Format
 
 Die Jahre sind dabei als Spalten modelliert:
 
@@ -55,7 +55,7 @@ Wann das Wide Format sinnvoll sein kann? Wenn..
 * Das empfangende System intern genau dieses Layout erwartet.
 Für reine Maschinenkommunikation ist das Wide Format dagegen oft unnötig starr.
 
-## Long-Format
+## Tabellen im Long-Format
 
 Jahr | Bezeichnung | Wert
 -- | -- | --
