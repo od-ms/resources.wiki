@@ -113,6 +113,14 @@ Siehe eigene Seite im Menü
 
 * Weizenbaum Institut Fundamentals - https://www.weizenbaum-institut.de/transfer/erklaeren-und-beraten/fundamentals/
 
+Standards
+* Cloud Sovereignty Framework - Das CSF ist ein Bewertungsmodell, das öffentlichen Auftraggebern ermöglicht, die Souveränität von Cloud-Diensten systematisch zu bewerten - Definiert Ziele "Sovereignty Objectives" (SOV-1 bis SOV-8) und Sovereignty Effectiveness Assurance Levels (SEAL-0 bis SEAL-4) - https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en
+* C3A - Criteria enabling Cloud Computing Autonomy - vom Bundesamt für Sicherheit in der Informationstechnik (BSI) - Präzisiert die Ziele SOV-1 bis SOV-6 der EU durch Vorgabe konkreter MUSS-Kriterien - https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260427_C3A.html
+* Cloud and AI Development Act (CADA) - EU-Paket für digitale Souveränität - definiert "UAL-1 bis UAL-4"
+* Kriterienkatalog für Produkte des IT-Planungsrates - https://www.it-planungsrat.de/fileadmin/beschluesse/2023/Beschluss2023_25_AL_Anlage_2_Kriterienkatalog_f%C3%BCr_Produkte_des_IT-Planungsrates.pdf
+* Vorgaben aus dem Deutschland-Stack - Da war mal ein Reifegradmodell angedacht - https://deutschland-stack.gov.de/gesamtbild/
+* Weitere Infos in dem Video der Aufzeichnung von OpenCode Connect 08/2026:  https://opencode.de/de/aktuelles/events/opencode-connect-august-2026-5984 
+
 ## Building Information Management
 
 * https://www.bim-ruhr.net/ - Building Information Management - Leitfaden und weitere Vorlagen-Dokumente von BIM Ruhr (2023)
