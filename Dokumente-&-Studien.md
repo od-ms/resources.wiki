@@ -82,6 +82,7 @@ Data portals in Germany - https://arxiv.org/abs/2106.09590
 Siehe eigene Seite im Menü
 
 ## Künstliche Intelligenz 
+* 2026 - KI-Leitfäden und Musterdokumente ("Richtig Prompten", "Dienstanweisung") für Behörden aus Bayern - https://www.stmfh.bayern.de/digitalisierung/ki/
 * 2026 - Datenschutz bei KI-Projekten (nicht nur) für Bayern - Orientierungshilfe zur EU-KI-Verordnung - https://www.datenschutz-bayern.de/ki/OH_KI.pdf
 * 2026 - KI Modellvergleich "MöVe" (nicht MöWe) der Bundesdruckerei - https://moeve.bundesdruckerei.de/
 * 2026 Die Vorstudie untersucht Möglichkeiten der Nachnutzung und Vereinheitlichung von KI-Systemen in der öffentlichen Verwaltung (ÖFIT, IT-Planungsrat) (KIPITZ, PLAIN, LLMoin, NRW. Genius, F13, AIGude, MUCGPT) - https://www.oeffentliche-it.de/publikationen/nachnutzung-generativer-ki-systeme/
